@@ -24,5 +24,9 @@
     "phone",
     "tablet",
     "large"
+  ],
+  "galleryPages": [
+    "pages/bedroom/bedroom.page",
+    "pages/kitchen/kitchen.page"
   ]
 }
