@@ -1,0 +1,526 @@
+{
+    "paddingOptions": {
+        "paddingLeft": {
+            "value": 2.5,
+            "unit": "%"
+        },
+        "paddingRight": {
+            "value": 2.5,
+            "unit": "%"
+        }
+    },
+    "uuid": "55b007bf-97ab-43a0-a0a0-3913de50b064",
+    "name": "Kitchen",
+    "cssClass": "page",
+    "layout": "custom",
+    "flow": "column",
+    "containers": [
+        {
+            "uuid": "5485e89e-d4a0-4909-b77b-1b6063eed0ca",
+            "name": "AVstudio",
+            "cssClass": "container brand",
+            "elements": [
+                {
+                    "uuid": "1604c17e-118c-4ccc-b60b-15d582e90f80",
+                    "type": "image",
+                    "name": "AVstudio logo",
+                    "cssClass": "image",
+                    "imgPath": "assets/images/avstudio.svg",
+                    "useExternalUrl": false,
+                    "variant": "simple",
+                    "fillType": "contain",
+                    "width": {
+                        "width": {
+                            "value": 148,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 58,
+                            "unit": "px"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "866059ca-9cb6-498f-ae7c-4ce78ed86d39",
+            "name": "Room selector",
+            "cssClass": "container nav",
+            "elements": [
+                {
+                    "uuid": "0147600d-053b-46e6-a49e-75058276004c",
+                    "type": "button",
+                    "name": "Living Room",
+                    "cssClass": "button",
+                    "text": "Living Room",
+                    "isPressed": false,
+                    "actions": [
+                        {
+                            "uid": "4140d8e1-acba-4eaf-89c4-002e281463c4",
+                            "name": "Open Living Room",
+                            "behaviour": "onPress",
+                            "type": "r",
+                            "pageFlipTarget": "pages/living-room/living-room.page"
+                        }
+                    ],
+                    "width": {
+                        "width": {
+                            "value": 31,
+                            "unit": "%"
+                        },
+                        "maxWidth": {
+                            "value": 128,
+                            "unit": "px"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 40,
+                            "unit": "px"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "fontSize": {
+                        "value": 13,
+                        "unit": "px"
+                    },
+                    "paddingOptions": {
+                        "padding": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    }
+                },
+                {
+                    "uuid": "2e9bfdc6-6f02-4aff-b83e-c28925de8566",
+                    "type": "button",
+                    "name": "Bedroom",
+                    "cssClass": "button",
+                    "text": "Bedroom",
+                    "isPressed": false,
+                    "actions": [
+                        {
+                            "uid": "d42b1449-c379-4542-a418-d1a1f0b4e008",
+                            "name": "Open Bedroom",
+                            "behaviour": "onPress",
+                            "type": "r",
+                            "pageFlipTarget": "pages/bedroom/bedroom.page"
+                        }
+                    ],
+                    "width": {
+                        "width": {
+                            "value": 31,
+                            "unit": "%"
+                        },
+                        "maxWidth": {
+                            "value": 128,
+                            "unit": "px"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 40,
+                            "unit": "px"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "fontSize": {
+                        "value": 13,
+                        "unit": "px"
+                    },
+                    "paddingOptions": {
+                        "padding": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    }
+                },
+                {
+                    "uuid": "247c381a-80c4-43d3-8046-297c608a58d3",
+                    "type": "button",
+                    "name": "Kitchen",
+                    "cssClass": "button",
+                    "text": "Kitchen",
+                    "isPressed": true,
+                    "actions": [
+                        {
+                            "uid": "fdb7adbb-5421-432c-bbe8-af8600f5a584",
+                            "name": "Open Kitchen",
+                            "behaviour": "onPress",
+                            "type": "r",
+                            "pageFlipTarget": "pages/kitchen/kitchen.page"
+                        }
+                    ],
+                    "width": {
+                        "width": {
+                            "value": 31,
+                            "unit": "%"
+                        },
+                        "maxWidth": {
+                            "value": 128,
+                            "unit": "px"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 40,
+                            "unit": "px"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "fontSize": {
+                        "value": 13,
+                        "unit": "px"
+                    },
+                    "paddingOptions": {
+                        "padding": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    }
+                }
+            ],
+            "childAnimate": "fade",
+            "childAnimateDelay": 35
+        },
+        {
+            "uuid": "e68ddbd5-498a-4909-911d-c1195afa7726",
+            "name": "Weather",
+            "cssClass": "container weather",
+            "elements": [
+                {
+                    "uuid": "000cede0-6498-45fa-a1d9-a856d63c93c4",
+                    "type": "text",
+                    "name": "Outdoor temperature",
+                    "cssClass": "text outside",
+                    "text": "<p>Outside &nbsp; <strong>18°C</strong></p>",
+                    "iconName": "LuCloudSun",
+                    "iconPosition": "left",
+                    "iconSize": {
+                        "value": 16,
+                        "unit": "px"
+                    },
+                    "fontSize": {
+                        "value": 16,
+                        "unit": "px"
+                    },
+                    "textColor": "#FFFFFF"
+                }
+            ]
+        },
+        {
+            "uuid": "08a3b4be-1de6-4df1-9f3c-a776e314d1e8",
+            "name": "Kitchen lights",
+            "cssClass": "container slot lightsSlot",
+            "elements": [
+                {
+                    "uuid": "333889e3-e44f-4dd3-bf30-89127b2fac35",
+                    "type": "subpage",
+                    "name": "Kitchen lights",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/kitchen/cards/lights.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "bfd56ed2-1519-4357-9518-49fe06747f14",
+            "name": "Cooking timer",
+            "cssClass": "container slot timerSlot",
+            "elements": [
+                {
+                    "uuid": "ae78f3f0-9232-4449-bb8d-6905d0f09cd8",
+                    "type": "customElement",
+                    "name": "Cooking timer",
+                    "cssClass": "cookingTimer",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "customElementId": "cookingTimer",
+                    "actions": [
+                        {
+                            "uid": "1b256594-d71e-4297-8098-b57489adee57",
+                            "name": "Timer button sound",
+                            "behaviour": "onChange",
+                            "type": "audio",
+                            "value": true,
+                            "audioSrcPath": "assets/audio/timer-tick.wav",
+                            "audioLoop": false,
+                            "audioVolumePercent": 18,
+                            "attachedEventName": "controlPressed",
+                            "onChangeActionUseCustomValue": true
+                        }
+                    ],
+                    "propValues": {
+                        "heading": "Cooking timer",
+                        "minutes": 18,
+                        "presets": "5,10,15,30"
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "0ecb88a8-5921-4670-9e74-610219f35773",
+            "name": "Ventilation",
+            "cssClass": "container slot fanSlot",
+            "elements": [
+                {
+                    "uuid": "96b723d3-681f-401c-b78e-7ec1adc028a1",
+                    "type": "subpage",
+                    "name": "Ventilation",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/kitchen/cards/ventilation.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "0b95a01a-fc92-42a1-b56a-f1335578c06f",
+            "name": "Music",
+            "cssClass": "container slot musicSlot",
+            "elements": [
+                {
+                    "boxShadow": {
+                        "mode": "theme"
+                    },
+                    "boxReflect": {
+                        "position": "bottom",
+                        "offset": 1,
+                        "startOpacity": 80,
+                        "endOpacity": 0
+                    },
+                    "attachedDatasource": {
+                        "datasource": null,
+                        "steps": []
+                    },
+                    "uuid": "c27b4221-2bf4-4500-831a-2bb459509bf0",
+                    "type": "mediaPlayer",
+                    "name": "Media Player",
+                    "cssClass": "mediaPlayerElement",
+                    "variant": "autonomic",
+                    "hidePlayerSelector": false,
+                    "playerTitle": "Music",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "mediaPlayerConfig": {
+                        "autonomic": {
+                            "deviceName": "Main MMS"
+                        }
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "b5dfb4bb-f4ab-4f88-b4f7-930a28f33974",
+            "name": "Appliances",
+            "cssClass": "container slot appliancesSlot",
+            "elements": [
+                {
+                    "uuid": "4fcd892c-1b63-4755-88c0-ac74ecab0f72",
+                    "type": "subpage",
+                    "name": "Appliances",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/kitchen/cards/appliances.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "inputParameters": {
+                        "oven": "180°C",
+                        "dishwasher": "42 min",
+                        "coffee": "Ready"
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "2f2e1369-11e1-4324-a1a5-f28c6c205b37",
+            "name": "Kitchen scenes",
+            "cssClass": "container slot scenesSlot",
+            "elements": [
+                {
+                    "uuid": "57e071bf-7396-447a-b62e-2fca867389dc",
+                    "type": "subpage",
+                    "name": "Kitchen scenes",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/kitchen/cards/scenes.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "background": {
+        "color": "#241d2b",
+        "customBackgroundImage": false,
+        "imgPath": "assets/images/evening.jpg",
+        "fillType": "cover",
+        "fillAlignX": "center",
+        "fillAlignY": "center",
+        "customBackgroundImageOpacity": 100,
+        "customBackgroundImageblur": 0,
+        "gradientBackground": {
+            "enabled": true,
+            "value": "linear-gradient(125deg,rgba(7,28,50,.74),rgba(42,30,48,.46),rgba(39,18,18,.66))",
+            "opacity": 100
+        },
+        "videoBackground": {
+            "enabled": true,
+            "src": "assets/video/cup.mp4",
+            "opacity": 100,
+            "blur": 0,
+            "loop": true
+        }
+    },
+    "actions": [
+        {
+            "uid": "95ffb3e6-d9db-4420-9c39-bc90f497d415",
+            "name": "Open Living Room",
+            "behaviour": "onSwipeLeft",
+            "type": "r",
+            "pageFlipTarget": "pages/living-room/living-room.page"
+        },
+        {
+            "uid": "c8c7804b-1219-4b02-9097-732394bb2a9a",
+            "name": "Open Bedroom",
+            "behaviour": "onSwipeRight",
+            "type": "r",
+            "pageFlipTarget": "pages/bedroom/bedroom.page"
+        }
+    ]
+}

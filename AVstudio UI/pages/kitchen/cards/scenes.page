@@ -1,0 +1,337 @@
+{
+  "uuid": "8a5a8194-bfdf-4c7b-b131-ad0fa79c6a04",
+  "name": "Kitchen scenes",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Kitchen scenes",
+      "uuid": "5fe946ab-d7e7-4415-aad2-d34ebdecbdef",
+      "elements": [
+        {
+          "type": "button",
+          "uuid": "6dfe8534-8d26-4710-b602-b4b6aed3b94f",
+          "name": "Breakfast",
+          "text": "Breakfast",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "iconName": "LuCoffee",
+          "iconPosition": "left",
+          "iconSize": {
+            "unit": "px",
+            "value": 15
+          },
+          "activeModeIndex": "$kitchenScene$",
+          "modes": [
+            {
+              "name": "Breakfast",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "25b644d0-3c69-48c7-a320-286a1a16e7e5",
+              "name": "Set kitchenScene",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "kitchenScene",
+              "value": "Breakfast"
+            },
+            {
+              "uid": "d6e2e637-e1f5-43f1-833a-f4184c408702",
+              "name": "Set ceiling",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "ceiling",
+              "value": "65"
+            },
+            {
+              "uid": "19cb661f-7bc3-4af5-b3bd-3b8dc8bf5c99",
+              "name": "Set worktop",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "worktop",
+              "value": "70"
+            },
+            {
+              "uid": "8a88ceb7-d4f4-4a74-9466-04a2c277c253",
+              "name": "Set island",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "island",
+              "value": "50"
+            },
+            {
+              "uid": "d3daf19b-1746-44a0-8377-eaa7669ab22a",
+              "name": "Set fanSpeed",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "fanSpeed",
+              "value": "Off"
+            },
+            {
+              "uid": "a6a7c024-b78f-4d8e-9d8e-aa4231801f2a",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 15
+            }
+          ],
+          "constraintsVertical": "center",
+          "deltaCenterY": "0px",
+          "constraintsHorizontal": "left",
+          "left": "7px",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          }
+        },
+        {
+          "type": "button",
+          "uuid": "c05a3dd7-fbf2-4441-9451-eccdce14d95c",
+          "name": "Cooking",
+          "text": "Cooking",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "iconName": "LuCookingPot",
+          "iconPosition": "left",
+          "iconSize": {
+            "unit": "px",
+            "value": 15
+          },
+          "activeModeIndex": "$kitchenScene$",
+          "modes": [
+            {
+              "name": "Cooking",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "7e1bed5f-4cf4-4cf1-a30f-585394106a8f",
+              "name": "Set kitchenScene",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "kitchenScene",
+              "value": "Cooking"
+            },
+            {
+              "uid": "6b81eb8b-505a-4e3d-b9ca-cd48e3c3fcf6",
+              "name": "Set ceiling",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "ceiling",
+              "value": "65"
+            },
+            {
+              "uid": "63cf826d-25c9-4aa4-873a-978d58348ff1",
+              "name": "Set worktop",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "worktop",
+              "value": "100"
+            },
+            {
+              "uid": "7c06518b-0739-4a8a-9bfd-c19661cc730a",
+              "name": "Set island",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "island",
+              "value": "35"
+            },
+            {
+              "uid": "e78ff4c5-8600-4551-ab3a-e37233b79260",
+              "name": "Set fanSpeed",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "fanSpeed",
+              "value": "Level 2"
+            },
+            {
+              "uid": "ff3dfccc-a278-4691-8ef0-1d174ebcb199",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 15
+            }
+          ],
+          "constraintsVertical": "center",
+          "deltaCenterY": "0px",
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          }
+        },
+        {
+          "type": "button",
+          "uuid": "5b6db11b-346c-4680-9de5-b650817e81b6",
+          "name": "Dinner",
+          "text": "Dinner",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "iconName": "LuUtensils",
+          "iconPosition": "left",
+          "iconSize": {
+            "unit": "px",
+            "value": 15
+          },
+          "activeModeIndex": "$kitchenScene$",
+          "modes": [
+            {
+              "name": "Dinner",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "30437526-05ae-4d06-bb8b-047fede4875f",
+              "name": "Set kitchenScene",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "kitchenScene",
+              "value": "Dinner"
+            },
+            {
+              "uid": "cf5c822b-a2e1-4a47-aef6-3d9e1540156b",
+              "name": "Set ceiling",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "ceiling",
+              "value": "20"
+            },
+            {
+              "uid": "1da07954-6955-4891-a7ed-7d27f78c4223",
+              "name": "Set worktop",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "worktop",
+              "value": "15"
+            },
+            {
+              "uid": "4655dc02-14bf-4040-b391-3b29bac982a8",
+              "name": "Set island",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "island",
+              "value": "60"
+            },
+            {
+              "uid": "6bc0d139-2088-47fd-a284-b2d1e7fc4416",
+              "name": "Set fanSpeed",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "fanSpeed",
+              "value": "Level 1"
+            },
+            {
+              "uid": "7f3500f3-6282-474b-b9d1-10a68251ad46",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 15
+            }
+          ],
+          "constraintsVertical": "center",
+          "deltaCenterY": "0px",
+          "constraintsHorizontal": "right",
+          "right": "7px",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          }
+        }
+      ],
+      "childAnimate": "slide-up",
+      "childAnimateDelay": 60
+    }
+  ],
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "background": {
+    "color": "transparent"
+  }
+}

@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.agents/
+.codex/
+.cursor/
+.mcp.json
+.env
+*.env
+!AVstudio UI/env/*.example.env
+node_modules/
+AVstudio UI/build/
+AVstudio UI/connectors/*.avstouch

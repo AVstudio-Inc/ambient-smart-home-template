@@ -1,0 +1,554 @@
+{
+    "paddingOptions": {
+        "paddingLeft": {
+            "value": 2.5,
+            "unit": "%"
+        },
+        "paddingRight": {
+            "value": 2.5,
+            "unit": "%"
+        }
+    },
+    "uuid": "98c0d0c1-c32c-4c94-b6d7-f34d62cb5b20",
+    "name": "Living Room",
+    "cssClass": "page",
+    "layout": "custom",
+    "flow": "column",
+    "containers": [
+        {
+            "uuid": "64993217-7031-448d-80c9-c3957319b3b1",
+            "name": "AVstudio",
+            "cssClass": "container brand",
+            "elements": [
+                {
+                    "uuid": "e0863dd5-910f-4525-b717-b9b5a384ec6b",
+                    "type": "image",
+                    "name": "AVstudio logo",
+                    "cssClass": "image",
+                    "imgPath": "assets/images/avstudio.svg",
+                    "useExternalUrl": false,
+                    "variant": "simple",
+                    "fillType": "contain",
+                    "width": {
+                        "width": {
+                            "value": 148,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 58,
+                            "unit": "px"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "80123eff-23f0-4276-851e-18cbfb517fbe",
+            "name": "Room selector",
+            "cssClass": "container nav",
+            "elements": [
+                {
+                    "uuid": "ce59a009-647b-48c4-a760-c158c45a84c8",
+                    "type": "button",
+                    "name": "Living Room",
+                    "cssClass": "button",
+                    "text": "Living Room",
+                    "isPressed": true,
+                    "actions": [
+                        {
+                            "uid": "cd6b8dca-6b49-41a2-b08f-b91698b7941c",
+                            "name": "Open Living Room",
+                            "behaviour": "onPress",
+                            "type": "r",
+                            "pageFlipTarget": "pages/living-room/living-room.page"
+                        }
+                    ],
+                    "width": {
+                        "width": {
+                            "value": 31,
+                            "unit": "%"
+                        },
+                        "maxWidth": {
+                            "value": 128,
+                            "unit": "px"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 40,
+                            "unit": "px"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "fontSize": {
+                        "value": 13,
+                        "unit": "px"
+                    },
+                    "paddingOptions": {
+                        "padding": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    }
+                },
+                {
+                    "uuid": "de68facc-636f-4abd-a51a-e6544d4cc9b2",
+                    "type": "button",
+                    "name": "Bedroom",
+                    "cssClass": "button",
+                    "text": "Bedroom",
+                    "isPressed": false,
+                    "actions": [
+                        {
+                            "uid": "e5f59aed-00e6-4a99-9287-64fc52bf1712",
+                            "name": "Open Bedroom",
+                            "behaviour": "onPress",
+                            "type": "r",
+                            "pageFlipTarget": "pages/bedroom/bedroom.page"
+                        }
+                    ],
+                    "width": {
+                        "width": {
+                            "value": 31,
+                            "unit": "%"
+                        },
+                        "maxWidth": {
+                            "value": 128,
+                            "unit": "px"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 40,
+                            "unit": "px"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "fontSize": {
+                        "value": 13,
+                        "unit": "px"
+                    },
+                    "paddingOptions": {
+                        "padding": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    }
+                },
+                {
+                    "uuid": "a0a88061-80df-45ca-b4da-417115004314",
+                    "type": "button",
+                    "name": "Kitchen",
+                    "cssClass": "button",
+                    "text": "Kitchen",
+                    "isPressed": false,
+                    "actions": [
+                        {
+                            "uid": "6abcb76c-d8e3-405e-acdb-efbaef04a920",
+                            "name": "Open Kitchen",
+                            "behaviour": "onPress",
+                            "type": "r",
+                            "pageFlipTarget": "pages/kitchen/kitchen.page"
+                        }
+                    ],
+                    "width": {
+                        "width": {
+                            "value": 31,
+                            "unit": "%"
+                        },
+                        "maxWidth": {
+                            "value": 128,
+                            "unit": "px"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 40,
+                            "unit": "px"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "fontSize": {
+                        "value": 13,
+                        "unit": "px"
+                    },
+                    "paddingOptions": {
+                        "padding": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    }
+                }
+            ],
+            "childAnimate": "fade",
+            "childAnimateDelay": 35
+        },
+        {
+            "uuid": "6fe28182-5044-4501-b73b-4985ebc899d1",
+            "name": "Weather",
+            "cssClass": "container weather",
+            "elements": [
+                {
+                    "uuid": "739ff109-c97d-4efc-9109-5baa2f0b2b3f",
+                    "type": "text",
+                    "name": "Outdoor temperature",
+                    "cssClass": "text outside",
+                    "text": "<p>Outside &nbsp; <strong>18°C</strong></p>",
+                    "iconName": "LuCloudSun",
+                    "iconPosition": "left",
+                    "iconSize": {
+                        "value": 16,
+                        "unit": "px"
+                    },
+                    "fontSize": {
+                        "value": 16,
+                        "unit": "px"
+                    },
+                    "textColor": "#FFFFFF"
+                }
+            ]
+        },
+        {
+            "uuid": "32fa6a72-2620-41e0-8bb6-fcf200732c89",
+            "name": "Climate",
+            "cssClass": "container slot climateSlot",
+            "elements": [
+                {
+                    "uuid": "209ecf23-ca12-4760-ac1a-f265fcf2446f",
+                    "type": "subpage",
+                    "name": "Climate card",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/living-room/cards/climate.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "inputParameters": {
+                        "insideTemperature": "21.5"
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "929a124f-6edd-4bbb-ba30-9d39ab0a5d4e",
+            "name": "Scenes",
+            "cssClass": "container slot scenesSlot",
+            "elements": [
+                {
+                    "uuid": "d4e3bede-6ee1-429c-a589-13e926e8ac54",
+                    "name": "Scenes card",
+                    "type": "subpage",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/living-room/cards/scenes.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "uuid": "780052a4-df3a-4b0d-ac47-cd7c1fabdd15",
+            "name": "Lighting",
+            "cssClass": "container slot lightsSlot",
+            "elements": [
+                {
+                    "uuid": "c5a0db0c-9ed9-452f-8d28-02fffa75b49d",
+                    "type": "subpage",
+                    "name": "Lighting card",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/living-room/cards/lighting.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "efe60cb6-f8d4-45bd-b6a4-068451c604b0",
+            "name": "Music",
+            "cssClass": "container slot musicSlot",
+            "elements": [
+                {
+                    "boxShadow": {
+                        "mode": "theme"
+                    },
+                    "boxReflect": {
+                        "position": "bottom",
+                        "offset": 1,
+                        "startOpacity": 80,
+                        "endOpacity": 0
+                    },
+                    "attachedDatasource": {
+                        "datasource": null,
+                        "steps": []
+                    },
+                    "uuid": "f2aa1b9f-7c7c-4a12-acf9-f0dd71e6ac7e",
+                    "type": "mediaPlayer",
+                    "name": "Media Player",
+                    "cssClass": "mediaPlayerElement",
+                    "variant": "autonomic",
+                    "hidePlayerSelector": false,
+                    "playerTitle": "Music",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "mediaPlayerConfig": {
+                        "autonomic": {
+                            "deviceName": "Main MMS"
+                        }
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "cd133a43-b185-4108-9748-05e860026676",
+            "name": "Shades",
+            "cssClass": "container slot shadesSlot",
+            "elements": [
+                {
+                    "uuid": "a1a26fa9-770e-47e3-b573-bff494161fdc",
+                    "type": "subpage",
+                    "name": "Shades card",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/shared/shades.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "97e02383-7633-4857-a6dd-626d77baa28a",
+            "name": "Humidity",
+            "cssClass": "container slot humiditySlot",
+            "elements": [
+                {
+                    "uuid": "ff9cac7c-b23e-4f88-bdc9-d2a9e750d3eb",
+                    "name": "Humidity card",
+                    "type": "subpage",
+                    "cssClass": "subpage",
+                    "subpageName": "pages/living-room/cards/humidity.page",
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "inputParameters": {
+                        "livingRoom": "48",
+                        "bedroom": "45",
+                        "kitchen": "51"
+                    },
+                    "animate": "fade"
+                }
+            ]
+        },
+        {
+            "uuid": "d967beaa-7b0d-4204-95e1-3f3aa7d1fbd8",
+            "name": "History",
+            "cssClass": "container history",
+            "elements": [
+                {
+                    "uuid": "a3672878-bc9d-4d5f-b46e-f409d3cd348e",
+                    "name": "Temperature history",
+                    "type": "customElement",
+                    "cssClass": "chart",
+                    "customElementId": "temperatureHistory",
+                    "propValues": {
+                        "heading": "Temperature history",
+                        "readings": "#datasources/temperatureHistory/temperatureHistory.datasource:#",
+                        "accent": "#A2E7F7",
+                        "showRange": true
+                    },
+                    "width": {
+                        "width": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minWidth": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "height": {
+                        "height": {
+                            "value": 100,
+                            "unit": "%"
+                        },
+                        "minHeight": {
+                            "value": 0,
+                            "unit": "px"
+                        }
+                    },
+                    "attachedDatasource": {
+                        "datasource": "datasources/temperatureHistory/temperatureHistory.datasource",
+                        "steps": []
+                    },
+                    "animate": "fade"
+                }
+            ],
+            "background": {
+                "color": "transparent",
+                "backgroundElementsBlur": 16
+            },
+            "border": {
+                "useBorder": true,
+                "borderWidth": 0,
+                "borderStyle": "solid",
+                "borderColor": "transparent",
+                "borderRadius": 0,
+                "borderTopLeftRadius": 32,
+                "borderTopRightRadius": 32
+            }
+        }
+    ],
+    "background": {
+        "color": "transparent",
+        "videoBackground": {
+            "enabled": true,
+            "src": "assets/video/rain.mp4",
+            "opacity": 31
+        }
+    },
+    "actions": [
+        {
+            "uid": "9480654b-54fa-4a67-b89b-71d73f3050a9",
+            "name": "Open Bedroom",
+            "behaviour": "onSwipeLeft",
+            "type": "r",
+            "pageFlipTarget": "pages/bedroom/bedroom.page"
+        },
+        {
+            "uid": "7ab6b6e8-450d-4bf9-a29d-5d9ef96669fe",
+            "name": "Open Kitchen",
+            "behaviour": "onSwipeRight",
+            "type": "r",
+            "pageFlipTarget": "pages/kitchen/kitchen.page"
+        }
+    ]
+}

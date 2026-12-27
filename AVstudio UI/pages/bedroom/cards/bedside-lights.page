@@ -1,0 +1,302 @@
+{
+  "uuid": "38be314c-dbfb-4cc1-b81d-09c8b4d968c4",
+  "name": "Bedside lights",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Bedside lights",
+      "uuid": "bd8f7980-9c9e-498e-a3dd-5626281e34d4",
+      "elements": [
+        {
+          "uuid": "eda4ef88-a982-498e-85d9-9c71a6dc53ea",
+          "type": "text",
+          "name": "Bedside lights",
+          "text": "<p><strong>Bedside lights</strong></p>",
+          "textColor": "#162e2c",
+          "fontSize": {
+            "value": 22,
+            "unit": "px"
+          },
+          "iconName": "LuLightbulb",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 24,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "14px",
+          "constraintsVertical": "top",
+          "top": "14px",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 15
+                },
+                "iconSize": {
+                  "unit": "px",
+                  "value": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "bdf7aa0b-73da-4b06-a1ed-df83c4a18461",
+          "type": "text",
+          "name": "Left lamp",
+          "text": "Left lamp",
+          "textColor": "#162e2c",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "15px",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "deltaCenterY": "-45px"
+        },
+        {
+          "uuid": "562ddb3d-4cdd-4f5c-874c-dc18e3a6d001",
+          "type": "text",
+          "name": "Left lamp value",
+          "text": "<p><strong><varNumber variableName=\"leftLamp\"/>%</strong></p>",
+          "textColor": "#162e2c",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "right",
+          "right": "15px",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "deltaCenterY": "-45px"
+        },
+        {
+          "uuid": "96e05204-8419-4943-b16c-a80c8d15ca4e",
+          "type": "slider",
+          "name": "Left lamp",
+          "variant": "simple",
+          "isVertical": false,
+          "reverse": false,
+          "minValue": 0,
+          "maxValue": 100,
+          "step": 1,
+          "directValue1": "$leftLamp$",
+          "directValue2": 100,
+          "trackSize": {
+            "value": 4,
+            "unit": "px"
+          },
+          "thumbWidth": {
+            "value": 19,
+            "unit": "px"
+          },
+          "thumbHeight": {
+            "value": 19,
+            "unit": "px"
+          },
+          "valueTooltipText": "Tooltip",
+          "valueTooltipPlacement": "before",
+          "valueTooltip2Text": "Tooltip 2",
+          "valueTooltip2Placement": "before",
+          "valueTooltipVisibility": "hidden",
+          "boxShadow": {
+            "mode": "theme"
+          },
+          "boxReflect": {
+            "position": "bottom",
+            "offset": 1,
+            "startOpacity": 80,
+            "endOpacity": 0
+          },
+          "attachedDatasource": {
+            "datasource": null,
+            "steps": []
+          },
+          "actions": [
+            {
+              "uid": "be1c9fe6-f689-498c-a904-23058298c3f6",
+              "name": "Set Left lamp",
+              "behaviour": "onChange",
+              "signalName_signal": "",
+              "signalName_signal2": "",
+              "type": "v",
+              "attachedVariableName": "leftLamp",
+              "onChangeActionUseCustomValue": false
+            }
+          ],
+          "height": {
+            "height": {
+              "value": 40,
+              "unit": "px"
+            }
+          },
+          "left": "10px",
+          "right": "10px",
+          "constraintsHorizontal": "both",
+          "constraintsVertical": "center",
+          "deltaCenterY": "-16px",
+          "top": "68px"
+        },
+        {
+          "uuid": "47cd6ee8-a6c1-4960-bc71-0252d2813fa6",
+          "type": "text",
+          "name": "Right lamp",
+          "text": "Right lamp",
+          "textColor": "#162e2c",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "15px",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "deltaCenterY": "35px"
+        },
+        {
+          "uuid": "5fa90416-12e7-4312-ad7d-65a26aae76c2",
+          "type": "text",
+          "name": "Right lamp value",
+          "text": "<p><strong><varNumber variableName=\"rightLamp\"/>%</strong></p>",
+          "textColor": "#162e2c",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "right",
+          "right": "15px",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "deltaCenterY": "35px"
+        },
+        {
+          "uuid": "acc29a2a-f934-47a2-86d2-e70666604e44",
+          "type": "slider",
+          "name": "Right lamp",
+          "variant": "simple",
+          "isVertical": false,
+          "reverse": false,
+          "minValue": 0,
+          "maxValue": 100,
+          "step": 1,
+          "directValue1": "$rightLamp$",
+          "directValue2": 100,
+          "trackSize": {
+            "value": 4,
+            "unit": "px"
+          },
+          "thumbWidth": {
+            "value": 19,
+            "unit": "px"
+          },
+          "thumbHeight": {
+            "value": 19,
+            "unit": "px"
+          },
+          "valueTooltipText": "Tooltip",
+          "valueTooltipPlacement": "before",
+          "valueTooltip2Text": "Tooltip 2",
+          "valueTooltip2Placement": "before",
+          "valueTooltipVisibility": "hidden",
+          "boxShadow": {
+            "mode": "theme"
+          },
+          "boxReflect": {
+            "position": "bottom",
+            "offset": 1,
+            "startOpacity": 80,
+            "endOpacity": 0
+          },
+          "attachedDatasource": {
+            "datasource": null,
+            "steps": []
+          },
+          "actions": [
+            {
+              "uid": "d2b468ad-f7fd-4373-9040-9dc7d708258e",
+              "name": "Set Right lamp",
+              "behaviour": "onChange",
+              "signalName_signal": "",
+              "signalName_signal2": "",
+              "type": "v",
+              "attachedVariableName": "rightLamp",
+              "onChangeActionUseCustomValue": false
+            }
+          ],
+          "height": {
+            "height": {
+              "value": 40,
+              "unit": "px"
+            }
+          },
+          "left": "10px",
+          "right": "10px",
+          "constraintsHorizontal": "both",
+          "constraintsVertical": "center",
+          "deltaCenterY": "64px",
+          "top": "144px"
+        }
+      ]
+    }
+  ],
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "background": {
+    "color": "#FFFFFF"
+  }
+}

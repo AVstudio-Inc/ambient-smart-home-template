@@ -1,0 +1,73 @@
+{
+  "scene": {
+    "type": "string",
+    "defaultValue": "Morning",
+    "currentValue": "Morning"
+  },
+  "brightness": {
+    "type": "number",
+    "defaultValue": 75,
+    "currentValue": 75
+  },
+  "shades": {
+    "type": "number",
+    "defaultValue": 0,
+    "currentValue": 0
+  },
+  "temperature": {
+    "type": "number",
+    "defaultValue": 22.5,
+    "currentValue": 22.5,
+    "formatValueFunctionUid": "functions/formatTemperature.js"
+  },
+  "leftLamp": {
+    "type": "number",
+    "defaultValue": 35,
+    "currentValue": 35
+  },
+  "rightLamp": {
+    "type": "number",
+    "defaultValue": 10,
+    "currentValue": 10
+  },
+  "nightLight": {
+    "type": "string",
+    "defaultValue": "10%",
+    "currentValue": "10%"
+  },
+  "climateMode": {
+    "type": "string",
+    "defaultValue": "Auto",
+    "currentValue": "Auto"
+  },
+  "bedroomScene": {
+    "type": "string",
+    "defaultValue": "Reading",
+    "currentValue": "Reading"
+  },
+  "ceiling": {
+    "type": "number",
+    "defaultValue": 65,
+    "currentValue": 65
+  },
+  "worktop": {
+    "type": "number",
+    "defaultValue": 100,
+    "currentValue": 100
+  },
+  "island": {
+    "type": "number",
+    "defaultValue": 35,
+    "currentValue": 35
+  },
+  "fanSpeed": {
+    "type": "string",
+    "defaultValue": "Level 2",
+    "currentValue": "Level 2"
+  },
+  "kitchenScene": {
+    "type": "string",
+    "defaultValue": "Cooking",
+    "currentValue": "Cooking"
+  }
+}

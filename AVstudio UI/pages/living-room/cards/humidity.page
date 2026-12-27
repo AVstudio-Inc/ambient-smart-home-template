@@ -1,0 +1,282 @@
+{
+  "uuid": "0e9bb8a3-d672-471b-ada9-2b80660eff50",
+  "name": "Humidity",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Humidity",
+      "uuid": "fbb71d2c-f147-464a-9d73-28103d06ba2e",
+      "elements": [
+        {
+          "uuid": "8cffceb1-2e45-4992-b275-98c4ec82a3b8",
+          "type": "text",
+          "name": "Humidity",
+          "text": "Humidity",
+          "left": "17px",
+          "constraintsHorizontal": "left",
+          "top": "10px",
+          "constraintsVertical": "top",
+          "fontSize": {
+            "unit": "px",
+            "value": 20
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 16
+                }
+              }
+            }
+          ],
+          "textColor": "#FFFFFF"
+        },
+        {
+          "uuid": "9a086a94-2daf-464b-8190-73903f78e152",
+          "type": "text",
+          "name": "Humidity value",
+          "text": "<p><strong><parameter name=\"livingRoom\">Default</parameter></strong>%</p>",
+          "left": "15px",
+          "constraintsHorizontal": "left",
+          "deltaCenterY": "-21px",
+          "constraintsVertical": "center",
+          "fontSize": {
+            "unit": "px",
+            "value": 42
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 26
+                }
+              }
+            }
+          ],
+          "textColor": "#B3FFF1"
+        },
+        {
+          "uuid": "5fb30be1-7d4c-4ef7-9879-8e445dc94ecc",
+          "type": "text",
+          "name": "Living Room",
+          "text": "Living Room",
+          "right": "15px",
+          "constraintsHorizontal": "right",
+          "deltaCenterY": "-21px",
+          "constraintsVertical": "center",
+          "fontSize": {
+            "unit": "px",
+            "value": 16
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 11
+                }
+              }
+            }
+          ],
+          "textColor": "#FFFFFF"
+        },
+        {
+          "uuid": "15cb102e-c22a-4fe1-9ad2-26866c67bfa0",
+          "type": "text",
+          "name": "Humidity icon",
+          "text": "",
+          "iconName": "LuDroplets",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          },
+          "background": {
+            "color": "#FFFFFF28"
+          },
+          "right": "14px",
+          "constraintsHorizontal": "right",
+          "top": "10px",
+          "constraintsVertical": "top",
+          "width": {
+            "width": {
+              "unit": "px",
+              "value": 35
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 35
+            }
+          },
+          "iconPosition": "top",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "width": {
+                  "width": {
+                    "unit": "px",
+                    "value": 25
+                  }
+                },
+                "height": {
+                  "height": {
+                    "unit": "px",
+                    "value": 25
+                  }
+                }
+              }
+            }
+          ],
+          "textColor": "#FFFFFF",
+          "iconColor": "#FFFFFF"
+        },
+        {
+          "uuid": "d706cc91-a944-48ca-96bb-52c59cd3a666",
+          "type": "text",
+          "name": "Bedroom",
+          "text": "Bedroom",
+          "iconName": "LuBedDouble",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "textColor": "#FFFFFF",
+          "left": "15px",
+          "constraintsHorizontal": "left",
+          "bottom": "46px",
+          "constraintsVertical": "bottom",
+          "fontSize": {
+            "unit": "px",
+            "value": 14
+          }
+        },
+        {
+          "uuid": "53c3eccb-8399-4c84-9b85-ce761fd3310d",
+          "type": "text",
+          "name": "Second humidity",
+          "text": "<p><strong><parameter name=\"bedroom\">Default</parameter>%</strong></p>",
+          "textColor": "#B3FFF1",
+          "right": "15px",
+          "constraintsHorizontal": "right",
+          "bottom": "46px",
+          "constraintsVertical": "bottom",
+          "fontSize": {
+            "unit": "px",
+            "value": 18
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "880908fd-1f17-4c59-817f-342d4c87c9d2",
+          "type": "text",
+          "name": "Kitchen",
+          "text": "Kitchen",
+          "iconName": "LuCookingPot",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "textColor": "#FFFFFF",
+          "left": "15px",
+          "constraintsHorizontal": "left",
+          "bottom": "15px",
+          "constraintsVertical": "bottom",
+          "fontSize": {
+            "unit": "px",
+            "value": 14
+          }
+        },
+        {
+          "uuid": "fec4dca3-4fb2-46e0-9d27-6261fb6d6e22",
+          "type": "text",
+          "name": "Third humidity",
+          "text": "<p><strong><parameter name=\"kitchen\">Default</parameter>%</strong></p>",
+          "textColor": "#B3FFF1",
+          "right": "15px",
+          "constraintsHorizontal": "right",
+          "bottom": "15px",
+          "constraintsVertical": "bottom",
+          "fontSize": {
+            "unit": "px",
+            "value": 18
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "background": {
+    "color": "#095D70",
+    "gradientBackground": {
+      "enabled": true,
+      "value": "linear-gradient(145deg, #107779 0%, #07586B 53%, #123C5A 100%)",
+      "opacity": 100
+    }
+  },
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "parameters": {
+    "livingRoom": {
+      "type": "number",
+      "defaultValue": 48,
+      "currentValue": 48
+    },
+    "bedroom": {
+      "type": "number",
+      "defaultValue": 45,
+      "currentValue": 45
+    },
+    "kitchen": {
+      "type": "number",
+      "defaultValue": 51,
+      "currentValue": 51
+    }
+  }
+}

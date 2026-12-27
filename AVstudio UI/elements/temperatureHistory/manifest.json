@@ -1,0 +1,45 @@
+{
+  "format": "avstudio-component/v1",
+  "renderer": "web-component",
+  "label": "Temperature History",
+  "description": "Plots hourly temperatures and highlights the latest reading.",
+  "datasource": {
+    "required": true,
+    "description": "Attach an array of at least two hourly temperatures in °C, oldest first. For the sample data, select Root under Temperatures.",
+    "example": [
+      21.2,
+      20.8,
+      20.5,
+      20.6,
+      21.1
+    ]
+  },
+  "props": [
+    {
+      "name": "heading",
+      "type": "string",
+      "label": "Title",
+      "description": "Shown above the chart."
+    },
+    {
+      "name": "readings",
+      "type": "array",
+      "label": "Temperatures",
+      "description": "Hourly readings in °C, oldest first. The chart uses the latest 169 values."
+    },
+    {
+      "name": "accent",
+      "type": "string",
+      "control": "color",
+      "label": "Highlight color",
+      "description": "CSS color for recent readings and the current temperature. Example: #A2E7F7."
+    },
+    {
+      "name": "showRange",
+      "type": "boolean",
+      "label": "Show range",
+      "description": "Show the lowest and highest temperatures when space allows."
+    }
+  ],
+  "events": []
+}

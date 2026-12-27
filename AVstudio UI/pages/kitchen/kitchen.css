@@ -1,0 +1,93 @@
+/* The editor's device frame can be narrower than the browser window.
+   Give the page scope a box so its grid can query the actual panel. */
+:scope {
+  display: block !important;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  container: room / size;
+}
+:scope > .page[data-av-layout="custom"] {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  scrollbar-width: none;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: 72px minmax(260px, 1fr) minmax(260px, 1fr) 58px;
+  gap: 16px;
+  grid-template-areas: "brand nav nav weather" "lights timer timer fan" "music timer timer appliances" ". scenes scenes .";
+}
+:scope :where(.brand, .nav, .weather) {
+  display: flex;
+  position: relative;
+  align-items: center;
+  min-width: 0;
+}
+:scope .brand {
+  grid-area: brand;
+  gap: 10px;
+}
+:scope .weather {
+  grid-area: weather;
+  justify-content: end;
+}
+
+:scope .nav {
+  grid-area: nav;
+  justify-content: center;
+  gap: 7px;
+}
+:scope .slot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: var(--av-container-overflow, auto);
+}
+:scope .lightsSlot {
+  grid-area: lights;
+}
+:scope .timerSlot {
+  grid-area: timer;
+}
+:scope .fanSlot {
+  grid-area: fan;
+}
+:scope .musicSlot {
+  grid-area: music;
+}
+:scope .appliancesSlot {
+  grid-area: appliances;
+}
+:scope .scenesSlot {
+  grid-area: scenes;
+}
+@container room (max-width: 1023px) or (max-aspect-ratio: 1/1) {
+  :scope > .page[data-av-layout="custom"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding-bottom: 14px;
+    grid-template-areas: "nav nav" "timer timer" "scenes scenes" "lights fan" "music appliances";
+    grid-template-rows: 52px minmax(278px, 1.6fr) 48px minmax(220px, 1fr) minmax(178px, 1fr);
+  }
+  :scope .nav {
+    gap: 4px;
+  }
+  :scope .brand,
+  :scope .weather {
+    display: none;
+  }
+}
+
+@container room (max-width: 369px) {
+  :scope > .page[data-av-layout="custom"] {
+    grid-template-areas: "nav" "timer" "scenes" "lights" "fan" "music" "appliances";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 52px 286px 48px 230px 200px 205px 190px;
+  }
+}

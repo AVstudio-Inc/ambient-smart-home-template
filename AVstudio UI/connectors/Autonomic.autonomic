@@ -1,0 +1,9 @@
+{
+  "type": "autonomic",
+  "devices": [
+    {
+      "name": "Main MMS",
+      "baseUrl": "@env:MMS_URL@"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "uuid": "babc6782-a797-411e-be14-0e74e2e758ca",
+  "name": "Night light",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Night light",
+      "uuid": "0e3765ec-1766-402f-b97d-4c0b9e302ac9",
+      "elements": [
+        {
+          "uuid": "b0c3e65c-dad8-41b0-a331-f050cf08a4c0",
+          "type": "text",
+          "name": "Night light",
+          "text": "<p><strong>Night light</strong></p>",
+          "textColor": "#ffffff",
+          "fontSize": {
+            "value": 21,
+            "unit": "px"
+          },
+          "iconName": "LuMoon",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 23,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "14px",
+          "constraintsVertical": "top",
+          "top": "15px",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 16
+                },
+                "iconSize": {
+                  "unit": "px",
+                  "value": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "cabc538f-43be-4ef9-8831-24157682dd01",
+          "type": "text",
+          "name": "Current value",
+          "text": "<p><strong><varString variableName=\"nightLight\">10%</varString></strong></p>",
+          "textColor": "#aff7f3",
+          "fontSize": {
+            "value": 54,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "14px",
+          "constraintsVertical": "center",
+          "deltaCenterY": "-24px",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 32
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "963f0eb7-62b7-47c1-9d9e-eb4adf942735",
+          "type": "text",
+          "name": "Floor lighting",
+          "text": "Floor lighting",
+          "textColor": "#ffffff",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "14px",
+          "constraintsVertical": "center",
+          "deltaCenterY": "19px",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "uuid": "9bffd6e7-b2eb-4cc4-92f8-e4c0cce1f2ec",
+          "name": "Off",
+          "text": "Off",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 28
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$nightLight$",
+          "modes": [
+            {
+              "name": "Off",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "55057e51-97e3-4de1-8268-35b88e62b304",
+              "name": "Set nightLight",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "nightLight",
+              "value": "Off"
+            }
+          ],
+          "constraintsHorizontal": "left",
+          "constraintsVertical": "bottom",
+          "bottom": "11px",
+          "left": "8px",
+          "animate": "slide-up"
+        },
+        {
+          "type": "button",
+          "uuid": "9eca3be6-4ffe-451c-989d-e3e2dfaa9e10",
+          "name": "10%",
+          "text": "10%",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 28
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$nightLight$",
+          "modes": [
+            {
+              "name": "10%",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "e3f5659f-6f6e-4230-89d2-e83511521417",
+              "name": "Set nightLight",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "nightLight",
+              "value": "10%"
+            }
+          ],
+          "constraintsHorizontal": "center",
+          "constraintsVertical": "bottom",
+          "bottom": "11px",
+          "deltaCenterX": "0px",
+          "animate": "slide-up"
+        },
+        {
+          "type": "button",
+          "uuid": "1f520a98-85f3-4065-95f1-13aa4e161f23",
+          "name": "25%",
+          "text": "25%",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 28
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$nightLight$",
+          "modes": [
+            {
+              "name": "25%",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "645e6b02-5f01-4ac5-8069-ce69de70b1d3",
+              "name": "Set nightLight",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "nightLight",
+              "value": "25%"
+            }
+          ],
+          "constraintsHorizontal": "right",
+          "constraintsVertical": "bottom",
+          "bottom": "11px",
+          "right": "8px",
+          "animate": "slide-up"
+        }
+      ],
+      "childAnimateDelay": 40
+    }
+  ],
+  "background": {
+    "color": "#095D70",
+    "gradientBackground": {
+      "enabled": true,
+      "value": "linear-gradient(145deg, #107779 0%, #07586B 53%, #123C5A 100%)",
+      "opacity": 100
+    }
+  },
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  }
+}

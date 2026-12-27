@@ -1,0 +1,306 @@
+{
+  "uuid": "8f220c2d-1149-4017-a8cc-4816e349e32e",
+  "name": "Scenes",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Scenes",
+      "uuid": "75b90dcd-6d3d-4800-a266-b87ede9af2ec",
+      "elements": [
+        {
+          "uuid": "d2d97253-3a7c-428f-984f-08ed36168a19",
+          "type": "button",
+          "name": "Morning",
+          "text": "Morning",
+          "iconName": "LuSun",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "isPressed": false,
+          "actions": [
+            {
+              "uid": "0792bd49-5316-5eca-bf59-54beec94aa64",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set scene",
+              "attachedVariableName": "scene",
+              "value": "Morning"
+            },
+            {
+              "uid": "a1510314-47a6-55fb-a3a5-6e7c708cd1fb",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set brightness",
+              "attachedVariableName": "brightness",
+              "value": "75"
+            },
+            {
+              "uid": "86ba2502-2517-55c1-b64f-5aa4fe45920a",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set shades",
+              "attachedVariableName": "shades",
+              "value": "0"
+            },
+            {
+              "uid": "99068a3d-751e-589c-a762-d022b5a26276",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set temperature",
+              "attachedVariableName": "temperature",
+              "value": "22.5"
+            },
+            {
+              "uid": "cfbc9b67-1d12-5355-8c8f-49a47def0ae8",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 15
+            }
+          ],
+          "activeModeIndex": "$scene$",
+          "modes": [
+            {
+              "name": "Morning",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "left": "7px",
+          "constraintsHorizontal": "left",
+          "deltaCenterY": "0px",
+          "constraintsVertical": "center",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          }
+        },
+        {
+          "uuid": "28aba21f-d3b9-41df-b24d-e38f30bd0b46",
+          "type": "button",
+          "name": "Evening",
+          "text": "Evening",
+          "iconName": "LuMoon",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "isPressed": false,
+          "actions": [
+            {
+              "uid": "6270a7a8-a6a0-5c49-a381-f7a76e709fca",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set scene",
+              "attachedVariableName": "scene",
+              "value": "Evening"
+            },
+            {
+              "uid": "80957b97-e20e-59fb-a196-138015c3306f",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set brightness",
+              "attachedVariableName": "brightness",
+              "value": "35"
+            },
+            {
+              "uid": "159fd487-34e4-5ec1-b973-af8b5df6de88",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set shades",
+              "attachedVariableName": "shades",
+              "value": "75"
+            },
+            {
+              "uid": "846d974b-e1c9-5566-abcc-e16a79628d97",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set temperature",
+              "attachedVariableName": "temperature",
+              "value": "23"
+            },
+            {
+              "uid": "e34ef498-adda-5e66-aaa2-718ed1a5b4fc",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 10
+            }
+          ],
+          "activeModeIndex": "$scene$",
+          "modes": [
+            {
+              "name": "Evening",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "deltaCenterY": "0px",
+          "constraintsVertical": "center",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          }
+        },
+        {
+          "uuid": "49fa23dc-0ca7-42bd-b3e4-ae9ec8f07e9a",
+          "type": "button",
+          "name": "Away",
+          "text": "Away",
+          "iconName": "LuDoorOpen",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "isPressed": false,
+          "actions": [
+            {
+              "uid": "98a66878-3b5c-5ce5-b9aa-b6b05a42caef",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set scene",
+              "attachedVariableName": "scene",
+              "value": "Away"
+            },
+            {
+              "uid": "3dfce02d-617c-508d-a33b-1ca1eaf36223",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set brightness",
+              "attachedVariableName": "brightness",
+              "value": "0"
+            },
+            {
+              "uid": "ae461e8f-0bbc-5e29-ae6b-46fb5f20740a",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set shades",
+              "attachedVariableName": "shades",
+              "value": "100"
+            },
+            {
+              "uid": "d29b2125-09bc-5f4b-9b0d-2bde3657888a",
+              "type": "v",
+              "behaviour": "onPress",
+              "name": "Set temperature",
+              "attachedVariableName": "temperature",
+              "value": "18"
+            },
+            {
+              "uid": "63c6390d-aa28-52a4-971a-f37a428b5eed",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 25
+            }
+          ],
+          "activeModeIndex": "$scene$",
+          "modes": [
+            {
+              "name": "Away",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "right": "7px",
+          "constraintsHorizontal": "right",
+          "deltaCenterY": "0px",
+          "constraintsVertical": "center",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "fontSize": {
+            "value": 14,
+            "unit": "px"
+          }
+        }
+      ],
+      "childAnimate": "slide-up",
+      "childAnimateDelay": 60
+    }
+  ],
+  "background": {
+    "color": "transparent"
+  }
+}

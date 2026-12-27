@@ -1,0 +1,535 @@
+{
+  "uuid": "efb1237a-6a99-47f1-911e-ac032e70c180",
+  "name": "Appliances",
+  "layout": "responsive",
+  "containers": [
+    {
+      "name": "Title",
+      "uuid": "972ef99e-4099-480f-8e53-f5703d436033",
+      "flow": "row",
+      "align": "flex-start",
+      "distribution": "flex-start",
+      "paddingOptions": {
+        "padding": {
+          "unit": "px",
+          "value": 0
+        },
+        "paddingLeft": {
+          "unit": "px",
+          "value": 18
+        },
+        "paddingRight": {
+          "unit": "px",
+          "value": 18
+        },
+        "paddingTop": {
+          "unit": "px",
+          "value": 12
+        }
+      },
+      "gap": {
+        "unit": "px",
+        "value": 4
+      },
+      "elements": [
+        {
+          "uuid": "05380473-be6e-4b67-b2fd-d7bdc87bc46a",
+          "name": "Appliances",
+          "type": "text",
+          "text": "Appliances",
+          "fontSize": {
+            "value": 21,
+            "unit": "px"
+          },
+          "textColor": "#162e2c",
+          "iconName": "",
+          "iconSize": {
+            "value": 20,
+            "unit": "px"
+          },
+          "iconPosition": "left",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "value": 16,
+                  "unit": "px"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oven",
+      "uuid": "ac866ff9-de75-45c2-9677-9ce0d678b8f2",
+      "flow": "row",
+      "align": "center",
+      "distribution": "flex-start",
+      "paddingOptions": {
+        "padding": {
+          "unit": "px",
+          "value": 0
+        },
+        "paddingLeft": {
+          "unit": "px",
+          "value": 12
+        },
+        "paddingRight": {
+          "unit": "px",
+          "value": 12
+        }
+      },
+      "gap": {
+        "unit": "px",
+        "value": 4
+      },
+      "elements": [
+        {
+          "uuid": "ab122a60-d722-4170-98c9-6e7917fa8332",
+          "name": "Oven icon",
+          "type": "text",
+          "text": "",
+          "fontSize": {
+            "value": 1,
+            "unit": "px"
+          },
+          "textColor": "#82513a",
+          "iconName": "LuFlame",
+          "iconSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "iconPosition": "top",
+          "width": {
+            "width": {
+              "value": 27,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 27,
+              "unit": "px"
+            }
+          },
+          "background": {
+            "color": "#f3e4d5"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          }
+        },
+        {
+          "uuid": "3f084c6b-cfe1-4032-a086-c8b907d67c63",
+          "type": "text",
+          "name": "Oven",
+          "text": "Oven",
+          "textColor": "#543828",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "iconName": "",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "value": 11,
+                  "unit": "px"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "spacer",
+          "width": {
+            "width": {
+              "value": 100,
+              "unit": "%"
+            },
+            "minWidth": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 1
+            }
+          },
+          "uuid": "b401053b-deb8-4d8c-97cf-45d6792d26ba",
+          "name": "Space before value"
+        },
+        {
+          "uuid": "e74eb2a6-3fcc-489e-9674-0d6a55e605d0",
+          "type": "text",
+          "name": "Oven status",
+          "text": "<p><parameter name=\"oven\">Default</parameter></p>",
+          "textColor": "#75402d",
+          "fontSize": {
+            "value": 20,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "value": 12,
+                  "unit": "px"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "size": {
+        "unit": "px",
+        "value": 46,
+        "manualMode": true
+      }
+    },
+    {
+      "name": "Dishwasher",
+      "uuid": "5f838dce-ccd0-4d10-b4db-85cea5252638",
+      "flow": "row",
+      "align": "center",
+      "distribution": "flex-start",
+      "paddingOptions": {
+        "padding": {
+          "unit": "px",
+          "value": 0
+        },
+        "paddingLeft": {
+          "unit": "px",
+          "value": 12
+        },
+        "paddingRight": {
+          "unit": "px",
+          "value": 12
+        }
+      },
+      "gap": {
+        "unit": "px",
+        "value": 4
+      },
+      "elements": [
+        {
+          "uuid": "f4496d01-797d-423d-86f4-bfac6015a604",
+          "name": "Dishwasher icon",
+          "type": "text",
+          "text": "",
+          "fontSize": {
+            "value": 1,
+            "unit": "px"
+          },
+          "textColor": "#82513a",
+          "iconName": "LuDroplets",
+          "iconSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "iconPosition": "top",
+          "width": {
+            "width": {
+              "value": 27,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 27,
+              "unit": "px"
+            }
+          },
+          "background": {
+            "color": "#f3e4d5"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          }
+        },
+        {
+          "uuid": "88d32d9b-b6fd-4a5d-a22d-ddd84d5be7c9",
+          "type": "text",
+          "name": "Dishwasher",
+          "text": "Dishwasher",
+          "textColor": "#543828",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "iconName": "",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "value": 11,
+                  "unit": "px"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "spacer",
+          "width": {
+            "width": {
+              "value": 100,
+              "unit": "%"
+            },
+            "minWidth": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 1
+            }
+          },
+          "uuid": "736bc772-0d58-4808-a3b1-b69ac213517b",
+          "name": "Space before value"
+        },
+        {
+          "uuid": "673cfc1d-f479-400d-baf2-b76c0c2acbb9",
+          "type": "text",
+          "name": "Dishwasher status",
+          "text": "<p><parameter name=\"dishwasher\">Default</parameter></p>",
+          "textColor": "#75402d",
+          "fontSize": {
+            "value": 20,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "value": 12,
+                  "unit": "px"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "size": {
+        "unit": "px",
+        "value": 46,
+        "manualMode": true
+      }
+    },
+    {
+      "name": "Coffee",
+      "uuid": "dc23ffda-cc85-4c04-9fa3-7918971189e8",
+      "flow": "row",
+      "align": "center",
+      "distribution": "flex-start",
+      "paddingOptions": {
+        "padding": {
+          "unit": "px",
+          "value": 0
+        },
+        "paddingLeft": {
+          "unit": "px",
+          "value": 12
+        },
+        "paddingRight": {
+          "unit": "px",
+          "value": 12
+        },
+        "paddingBottom": {
+          "unit": "px",
+          "value": 6
+        }
+      },
+      "gap": {
+        "unit": "px",
+        "value": 4
+      },
+      "elements": [
+        {
+          "uuid": "aa73bc9d-4aeb-4d76-8d0a-2ed259431afb",
+          "name": "Coffee icon",
+          "type": "text",
+          "text": "",
+          "fontSize": {
+            "value": 1,
+            "unit": "px"
+          },
+          "textColor": "#82513a",
+          "iconName": "LuCoffee",
+          "iconSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "iconPosition": "top",
+          "width": {
+            "width": {
+              "value": 27,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 27,
+              "unit": "px"
+            }
+          },
+          "background": {
+            "color": "#f3e4d5"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          }
+        },
+        {
+          "uuid": "a284a608-b232-4456-bbdf-db0f34cd7af1",
+          "type": "text",
+          "name": "Coffee",
+          "text": "Coffee",
+          "textColor": "#543828",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "iconName": "",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "value": 11,
+                  "unit": "px"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "spacer",
+          "width": {
+            "width": {
+              "value": 100,
+              "unit": "%"
+            },
+            "minWidth": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 1
+            }
+          },
+          "uuid": "a0fcd290-9d94-4907-b0dd-84b87864bdcf",
+          "name": "Space before value"
+        },
+        {
+          "uuid": "2673b3c8-1c3f-4eed-92b1-f5d7de0bf7b9",
+          "type": "text",
+          "name": "Coffee status",
+          "text": "<p><parameter name=\"coffee\">Default</parameter></p>",
+          "textColor": "#75402d",
+          "fontSize": {
+            "value": 20,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "value": 12,
+                  "unit": "px"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "size": {
+        "unit": "px",
+        "value": 52,
+        "manualMode": true
+      }
+    }
+  ],
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "background": {
+    "color": "#fff8ef"
+  },
+  "parameters": {
+    "oven": {
+      "type": "string",
+      "defaultValue": "180°C",
+      "currentValue": "180°C"
+    },
+    "dishwasher": {
+      "type": "string",
+      "defaultValue": "42 min",
+      "currentValue": "42 min"
+    },
+    "coffee": {
+      "type": "string",
+      "defaultValue": "Ready",
+      "currentValue": "Ready"
+    }
+  },
+  "flow": "column",
+  "gap": {
+    "unit": "px",
+    "value": 0
+  }
+}

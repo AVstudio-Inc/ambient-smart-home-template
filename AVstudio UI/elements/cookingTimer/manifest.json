@@ -1,0 +1,33 @@
+{
+  "format": "avstudio-component/v1",
+  "renderer": "web-component",
+  "label": "Cooking Timer",
+  "description": "Counts down from a chosen duration and keeps time when you switch rooms.",
+  "props": [
+    {
+      "name": "heading",
+      "label": "Title",
+      "type": "string",
+      "description": "Shown above the countdown."
+    },
+    {
+      "name": "minutes",
+      "label": "Duration",
+      "type": "number",
+      "description": "Initial countdown in minutes. Enter a whole number from 1 to 99."
+    },
+    {
+      "name": "presets",
+      "label": "Presets",
+      "type": "string",
+      "description": "Up to four durations in minutes, from 1 to 99. Separate them with commas, e.g. 5,10,15,30."
+    }
+  ],
+  "events": [
+    {
+      "name": "controlPressed",
+      "payload": "none",
+      "label": "Timer button pressed"
+    }
+  ]
+}

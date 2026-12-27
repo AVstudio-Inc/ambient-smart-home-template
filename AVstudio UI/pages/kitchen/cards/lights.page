@@ -1,0 +1,588 @@
+{
+  "uuid": "dd923987-4a34-4a5b-9bdd-398d84a76cd8",
+  "name": "Kitchen lights",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Kitchen lights",
+      "uuid": "f1a2cc22-241a-44fa-8a41-c9ea5a2e840b",
+      "elements": [
+        {
+          "uuid": "276e9c9f-da63-44eb-88c2-8bf4379a9d01",
+          "name": "Lighting",
+          "type": "text",
+          "text": "Lighting",
+          "fontSize": {
+            "value": 21,
+            "unit": "px"
+          },
+          "textColor": "#FFFFFF",
+          "iconName": "",
+          "iconSize": {
+            "value": 20,
+            "unit": "px"
+          },
+          "iconPosition": "left",
+          "constraintsHorizontal": "left",
+          "left": "17px",
+          "constraintsVertical": "top",
+          "top": "16px",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "5cfd68c6-efc5-434a-b78d-6699a06ed7ca",
+          "name": "Lighting icon",
+          "type": "text",
+          "text": "",
+          "fontSize": {
+            "value": 1,
+            "unit": "px"
+          },
+          "textColor": "#f6d7ec",
+          "iconName": "LuLightbulb",
+          "iconSize": {
+            "value": 19,
+            "unit": "px"
+          },
+          "iconPosition": "top",
+          "constraintsHorizontal": "right",
+          "right": "12px",
+          "constraintsVertical": "top",
+          "top": "10px",
+          "width": {
+            "width": {
+              "value": 35,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 35,
+              "unit": "px"
+            }
+          },
+          "background": {
+            "color": "#ffffff19"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          }
+        },
+        {
+          "uuid": "fc2dd74b-1257-4140-a9a6-e9bc7a30cc37",
+          "name": "Ceiling icon",
+          "type": "text",
+          "text": "",
+          "fontSize": {
+            "value": 1,
+            "unit": "px"
+          },
+          "textColor": "#f6d7ec",
+          "iconName": "LuLampCeiling",
+          "iconSize": {
+            "value": 24,
+            "unit": "px"
+          },
+          "iconPosition": "top",
+          "constraintsHorizontal": "left",
+          "left": "6px",
+          "constraintsVertical": "center",
+          "deltaCenterY": "-37px",
+          "width": {
+            "width": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "background": {
+            "color": "transparent"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          }
+        },
+        {
+          "uuid": "35913232-2bc9-4a67-b3ef-2b5645e17977",
+          "type": "text",
+          "name": "Ceiling",
+          "text": "Ceiling",
+          "textColor": "#FFFFFF",
+          "fontSize": {
+            "value": 15,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "left": "49px",
+          "deltaCenterY": "-49px"
+        },
+        {
+          "uuid": "85071db1-1678-4d03-8029-38a7cfb4a32a",
+          "type": "text",
+          "name": "Ceiling value",
+          "text": "<p><varNumber variableName=\"ceiling\"/>%</p>",
+          "textColor": "#f6d7ec",
+          "fontSize": {
+            "value": 17,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "right",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "right": "14px",
+          "deltaCenterY": "-49px"
+        },
+        {
+          "uuid": "837b3353-120d-4b38-bc26-0c3e37edb1f7",
+          "type": "slider",
+          "name": "Ceiling",
+          "variant": "simple",
+          "isVertical": false,
+          "reverse": false,
+          "minValue": 0,
+          "maxValue": 100,
+          "step": 1,
+          "directValue1": "$ceiling$",
+          "directValue2": 100,
+          "trackSize": {
+            "value": 5,
+            "unit": "px"
+          },
+          "thumbWidth": {
+            "value": 17,
+            "unit": "px"
+          },
+          "thumbHeight": {
+            "value": 17,
+            "unit": "px"
+          },
+          "valueTooltipText": "Tooltip",
+          "valueTooltipPlacement": "before",
+          "valueTooltip2Text": "Tooltip 2",
+          "valueTooltip2Placement": "before",
+          "valueTooltipVisibility": "hidden",
+          "boxShadow": {
+            "mode": "theme"
+          },
+          "boxReflect": {
+            "position": "bottom",
+            "offset": 1,
+            "startOpacity": 80,
+            "endOpacity": 0
+          },
+          "attachedDatasource": {
+            "datasource": null,
+            "steps": []
+          },
+          "actions": [
+            {
+              "uid": "029a1ba4-5fad-451e-8f0a-0e814208a063",
+              "name": "Set Ceiling",
+              "behaviour": "onChange",
+              "signalName_signal": "",
+              "signalName_signal2": "",
+              "type": "v",
+              "attachedVariableName": "ceiling",
+              "onChangeActionUseCustomValue": false
+            }
+          ],
+          "constraintsHorizontal": "both",
+          "constraintsVertical": "center",
+          "left": "45px",
+          "deltaCenterY": "-23px",
+          "height": {
+            "height": {
+              "value": 34,
+              "unit": "px"
+            }
+          },
+          "right": "12px"
+        },
+        {
+          "uuid": "320a4674-a849-4eb3-8359-aa687b88e273",
+          "name": "Worktop icon",
+          "type": "text",
+          "text": "",
+          "fontSize": {
+            "value": 1,
+            "unit": "px"
+          },
+          "textColor": "#f6d7ec",
+          "iconName": "LuLightbulb",
+          "iconSize": {
+            "value": 24,
+            "unit": "px"
+          },
+          "iconPosition": "top",
+          "constraintsHorizontal": "left",
+          "left": "6px",
+          "constraintsVertical": "center",
+          "deltaCenterY": "18px",
+          "width": {
+            "width": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "background": {
+            "color": "transparent"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          }
+        },
+        {
+          "uuid": "6ece3600-3ff2-420f-8198-845d627a62af",
+          "type": "text",
+          "name": "Worktop",
+          "text": "Worktop",
+          "textColor": "#FFFFFF",
+          "fontSize": {
+            "value": 15,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "left": "49px",
+          "deltaCenterY": "6px"
+        },
+        {
+          "uuid": "512e3584-6c0f-42db-9f20-7254de24f6ca",
+          "type": "text",
+          "name": "Worktop value",
+          "text": "<p><varNumber variableName=\"worktop\"/>%</p>",
+          "textColor": "#f6d7ec",
+          "fontSize": {
+            "value": 17,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "right",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "right": "14px",
+          "deltaCenterY": "6px"
+        },
+        {
+          "uuid": "621b379e-9f4b-4b35-a8f2-93c49939def7",
+          "type": "slider",
+          "name": "Worktop",
+          "variant": "simple",
+          "isVertical": false,
+          "reverse": false,
+          "minValue": 0,
+          "maxValue": 100,
+          "step": 1,
+          "directValue1": "$worktop$",
+          "directValue2": 100,
+          "trackSize": {
+            "value": 5,
+            "unit": "px"
+          },
+          "thumbWidth": {
+            "value": 17,
+            "unit": "px"
+          },
+          "thumbHeight": {
+            "value": 17,
+            "unit": "px"
+          },
+          "valueTooltipText": "Tooltip",
+          "valueTooltipPlacement": "before",
+          "valueTooltip2Text": "Tooltip 2",
+          "valueTooltip2Placement": "before",
+          "valueTooltipVisibility": "hidden",
+          "boxShadow": {
+            "mode": "theme"
+          },
+          "boxReflect": {
+            "position": "bottom",
+            "offset": 1,
+            "startOpacity": 80,
+            "endOpacity": 0
+          },
+          "attachedDatasource": {
+            "datasource": null,
+            "steps": []
+          },
+          "actions": [
+            {
+              "uid": "15c123cd-769b-41cb-8e52-5ab972f79a3e",
+              "name": "Set Worktop",
+              "behaviour": "onChange",
+              "signalName_signal": "",
+              "signalName_signal2": "",
+              "type": "v",
+              "attachedVariableName": "worktop",
+              "onChangeActionUseCustomValue": false
+            }
+          ],
+          "constraintsHorizontal": "both",
+          "constraintsVertical": "center",
+          "left": "45px",
+          "deltaCenterY": "32px",
+          "height": {
+            "height": {
+              "value": 34,
+              "unit": "px"
+            }
+          },
+          "right": "12px"
+        },
+        {
+          "uuid": "887cb18a-a505-4572-bf4e-f1ee75953ed9",
+          "name": "Island icon",
+          "type": "text",
+          "text": "",
+          "fontSize": {
+            "value": 1,
+            "unit": "px"
+          },
+          "textColor": "#f6d7ec",
+          "iconName": "LuLamp",
+          "iconSize": {
+            "value": 24,
+            "unit": "px"
+          },
+          "iconPosition": "top",
+          "constraintsHorizontal": "left",
+          "left": "6px",
+          "constraintsVertical": "center",
+          "deltaCenterY": "73px",
+          "width": {
+            "width": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "background": {
+            "color": "transparent"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          }
+        },
+        {
+          "uuid": "81441614-931e-4da4-a6d0-b04c58e159cf",
+          "type": "text",
+          "name": "Island",
+          "text": "Island",
+          "textColor": "#FFFFFF",
+          "fontSize": {
+            "value": 15,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "left": "49px",
+          "deltaCenterY": "61px"
+        },
+        {
+          "uuid": "4a7f0d10-f6ab-491d-9e4b-a8123cb81845",
+          "type": "text",
+          "name": "Island value",
+          "text": "<p><varNumber variableName=\"island\"/>%</p>",
+          "textColor": "#f6d7ec",
+          "fontSize": {
+            "value": 17,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "right",
+          "constraintsVertical": "center",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ],
+          "right": "14px",
+          "deltaCenterY": "61px"
+        },
+        {
+          "uuid": "468bd68c-605e-48f2-8ea8-81c8d0c23cf8",
+          "type": "slider",
+          "name": "Island",
+          "variant": "simple",
+          "isVertical": false,
+          "reverse": false,
+          "minValue": 0,
+          "maxValue": 100,
+          "step": 1,
+          "directValue1": "$island$",
+          "directValue2": 100,
+          "trackSize": {
+            "value": 5,
+            "unit": "px"
+          },
+          "thumbWidth": {
+            "value": 17,
+            "unit": "px"
+          },
+          "thumbHeight": {
+            "value": 17,
+            "unit": "px"
+          },
+          "valueTooltipText": "Tooltip",
+          "valueTooltipPlacement": "before",
+          "valueTooltip2Text": "Tooltip 2",
+          "valueTooltip2Placement": "before",
+          "valueTooltipVisibility": "hidden",
+          "boxShadow": {
+            "mode": "theme"
+          },
+          "boxReflect": {
+            "position": "bottom",
+            "offset": 1,
+            "startOpacity": 80,
+            "endOpacity": 0
+          },
+          "attachedDatasource": {
+            "datasource": null,
+            "steps": []
+          },
+          "actions": [
+            {
+              "uid": "1d056c72-a206-4c23-a033-69a509b89cd9",
+              "name": "Set Island",
+              "behaviour": "onChange",
+              "signalName_signal": "",
+              "signalName_signal2": "",
+              "type": "v",
+              "attachedVariableName": "island",
+              "onChangeActionUseCustomValue": false
+            }
+          ],
+          "constraintsHorizontal": "both",
+          "constraintsVertical": "center",
+          "left": "45px",
+          "deltaCenterY": "87px",
+          "height": {
+            "height": {
+              "value": 34,
+              "unit": "px"
+            }
+          },
+          "right": "12px"
+        }
+      ]
+    }
+  ],
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "background": {
+    "color": "#201f30ed"
+  }
+}

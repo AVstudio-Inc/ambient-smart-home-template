@@ -1,0 +1,364 @@
+{
+  "uuid": "0f886080-6fdb-4e3a-9a31-3ae5218152fd",
+  "name": "Lighting",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Lighting",
+      "uuid": "8e51c8af-7dd2-4b46-8b2d-80cea3f95908",
+      "elements": [
+        {
+          "uuid": "e4be9562-d85a-460e-9ed1-0034e2db4e70",
+          "type": "text",
+          "name": "Lighting",
+          "text": "<p>Lighting</p>",
+          "fontSize": {
+            "unit": "px",
+            "value": 20
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 16
+                }
+              }
+            }
+          ],
+          "left": "17px",
+          "constraintsHorizontal": "left",
+          "top": "10px",
+          "constraintsVertical": "top"
+        },
+        {
+          "uuid": "46c82e79-666e-435c-9955-b28c6327c5c1",
+          "type": "text",
+          "name": "Lighting value",
+          "text": "<p><strong><varNumber variableName=\"brightness\"/></strong>%</p>",
+          "fontSize": {
+            "unit": "px",
+            "value": 42
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 26
+                }
+              }
+            }
+          ],
+          "left": "15px",
+          "constraintsHorizontal": "left",
+          "deltaCenterY": "-28px",
+          "constraintsVertical": "center"
+        },
+        {
+          "uuid": "b96d3d2b-813e-4c48-82e1-ac3bdb3d5bd9",
+          "type": "text",
+          "name": "Lighting details",
+          "text": "Brightness",
+          "fontSize": {
+            "unit": "px",
+            "value": 14
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 11
+                }
+              }
+            }
+          ],
+          "right": "15px",
+          "constraintsHorizontal": "right",
+          "deltaCenterY": "-28px",
+          "constraintsVertical": "center"
+        },
+        {
+          "uuid": "9f0971a3-5b0e-43b4-a394-afdb2cd42351",
+          "type": "text",
+          "name": "Lighting icon",
+          "text": "",
+          "iconName": "LuLightbulb",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          },
+          "background": {
+            "color": "color-mix(in srgb, var(--av-project-brandColor) 10%, white)"
+          },
+          "width": {
+            "width": {
+              "unit": "px",
+              "value": 35
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 35
+            }
+          },
+          "iconPosition": "top",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "width": {
+                  "width": {
+                    "unit": "px",
+                    "value": 25
+                  }
+                },
+                "height": {
+                  "height": {
+                    "unit": "px",
+                    "value": 25
+                  }
+                }
+              }
+            }
+          ],
+          "right": "14px",
+          "constraintsHorizontal": "right",
+          "top": "10px",
+          "constraintsVertical": "top"
+        },
+        {
+          "uuid": "c466b590-c666-4271-936d-c4b024742d27",
+          "type": "slider",
+          "name": "Brightness",
+          "variant": "simple",
+          "isVertical": false,
+          "reverse": false,
+          "minValue": 0,
+          "maxValue": 100,
+          "step": 1,
+          "directValue1": "$brightness$",
+          "directValue2": 100,
+          "trackSize": {
+            "value": 4,
+            "unit": "px"
+          },
+          "thumbWidth": {
+            "value": 19,
+            "unit": "px"
+          },
+          "thumbHeight": {
+            "value": 19,
+            "unit": "px"
+          },
+          "valueTooltipText": "Tooltip",
+          "valueTooltipPlacement": "before",
+          "valueTooltip2Text": "Tooltip 2",
+          "valueTooltip2Placement": "before",
+          "valueTooltipVisibility": "hidden",
+          "boxShadow": {
+            "mode": "theme"
+          },
+          "boxReflect": {
+            "position": "bottom",
+            "offset": 1,
+            "startOpacity": 80,
+            "endOpacity": 0
+          },
+          "attachedDatasource": {
+            "datasource": null,
+            "steps": []
+          },
+          "actions": [
+            {
+              "uid": "69e77726-1633-453a-a61a-0986a2623109",
+              "name": "Set brightness",
+              "behaviour": "onChange",
+              "signalName_signal": "",
+              "signalName_signal2": "",
+              "type": "v",
+              "attachedVariableName": "brightness",
+              "onChangeActionUseCustomValue": false
+            }
+          ],
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 20.0
+            }
+          },
+          "left": "17px",
+          "right": "17px",
+          "constraintsHorizontal": "both",
+          "deltaCenterY": "19px",
+          "constraintsVertical": "center"
+        },
+        {
+          "type": "button",
+          "name": "Lighting Off",
+          "uuid": "9ce5d001-e236-4f4a-a9c6-dc69ac525286",
+          "text": "Off",
+          "actions": [
+            {
+              "type": "v",
+              "uid": "1970d422-11d2-4dcd-ad03-65abe5d0bff0",
+              "behaviour": "onPress",
+              "name": "Set brightness",
+              "attachedVariableName": "brightness",
+              "value": "0"
+            }
+          ],
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 26.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 18.0
+            }
+          },
+          "background": {
+            "color": "color-mix(in srgb, var(--av-project-brandColor) 11%, white)"
+          },
+          "left": "15px",
+          "constraintsHorizontal": "left",
+          "bottom": "13px",
+          "constraintsVertical": "bottom",
+          "animate": "slide-up"
+        },
+        {
+          "type": "button",
+          "name": "Lighting 50%",
+          "uuid": "71cb7cc8-9715-4cd7-af44-aabfe3642e6b",
+          "text": "50%",
+          "actions": [
+            {
+              "type": "v",
+              "uid": "b5ec8b7d-6892-4ee5-87d4-5a2d1c196211",
+              "behaviour": "onPress",
+              "name": "Set brightness",
+              "attachedVariableName": "brightness",
+              "value": "50"
+            }
+          ],
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 26.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 18.0
+            }
+          },
+          "background": {
+            "color": "color-mix(in srgb, var(--av-project-brandColor) 11%, white)"
+          },
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "bottom": "13px",
+          "constraintsVertical": "bottom",
+          "animate": "slide-up"
+        },
+        {
+          "type": "button",
+          "name": "Lighting Full",
+          "uuid": "fe1aabb4-2e5e-45fe-a226-8d8d36a54552",
+          "text": "Full",
+          "actions": [
+            {
+              "type": "v",
+              "uid": "ffac91a1-d249-44b0-8324-9fa2fef4b27d",
+              "behaviour": "onPress",
+              "name": "Set brightness",
+              "attachedVariableName": "brightness",
+              "value": "100"
+            }
+          ],
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 26.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 18.0
+            }
+          },
+          "background": {
+            "color": "color-mix(in srgb, var(--av-project-brandColor) 11%, white)"
+          },
+          "right": "15px",
+          "constraintsHorizontal": "right",
+          "bottom": "13px",
+          "constraintsVertical": "bottom",
+          "animate": "slide-up"
+        }
+      ],
+      "childAnimateDelay": 40
+    }
+  ],
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "background": {
+    "color": "#FFFFFF"
+  }
+}

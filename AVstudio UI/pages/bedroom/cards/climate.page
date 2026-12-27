@@ -1,0 +1,286 @@
+{
+  "uuid": "40fec7b7-98f8-4f70-be56-01624cf7e7cc",
+  "name": "Bedroom climate",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Bedroom climate",
+      "uuid": "4e3fbcb1-9203-4592-9ccd-f2ca63c16a8c",
+      "elements": [
+        {
+          "uuid": "b56f81ba-67e8-4f82-ae47-1fd693e36fdf",
+          "type": "text",
+          "name": "Climate set",
+          "text": "<p><strong>Climate</strong></p>",
+          "textColor": "#ffffff",
+          "fontSize": {
+            "value": 21,
+            "unit": "px"
+          },
+          "iconName": "LuThermometer",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 23,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "14px",
+          "constraintsVertical": "top",
+          "top": "15px",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 16
+                },
+                "iconSize": {
+                  "unit": "px",
+                  "value": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "8b59c455-cc0d-469f-ba92-38d0a9e47889",
+          "type": "text",
+          "name": "Current value",
+          "text": "<p><strong><parameter name=\"insideTemperature\">Default</parameter>°</strong></p>",
+          "textColor": "#aff7f3",
+          "fontSize": {
+            "value": 54,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "14px",
+          "constraintsVertical": "center",
+          "deltaCenterY": "-24px",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 32
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "2c411f18-67f9-4668-880c-be47ad97f39c",
+          "type": "text",
+          "name": "Room temperature   ·   Auto",
+          "text": "Room temperature",
+          "textColor": "#ffffff",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "constraintsHorizontal": "left",
+          "left": "14px",
+          "constraintsVertical": "center",
+          "deltaCenterY": "19px",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "uuid": "6edf625d-787d-4663-98ad-e601f7bd3cbd",
+          "name": "Heat",
+          "text": "Heat",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 28
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$climateMode$",
+          "modes": [
+            {
+              "name": "Heat",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "a42015e1-25fe-4d32-b5c2-99442325aeb2",
+              "name": "Set climateMode",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "climateMode",
+              "value": "Heat"
+            }
+          ],
+          "constraintsHorizontal": "left",
+          "constraintsVertical": "bottom",
+          "bottom": "11px",
+          "left": "8px",
+          "animate": "slide-up"
+        },
+        {
+          "type": "button",
+          "uuid": "e5c96acb-6179-4a38-bd52-d261234f1d75",
+          "name": "Auto",
+          "text": "Auto",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 28
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$climateMode$",
+          "modes": [
+            {
+              "name": "Auto",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "ce8ab864-0768-4c04-a5fd-fcc12e6da9a6",
+              "name": "Set climateMode",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "climateMode",
+              "value": "Auto"
+            }
+          ],
+          "constraintsHorizontal": "center",
+          "constraintsVertical": "bottom",
+          "bottom": "11px",
+          "deltaCenterX": "0px",
+          "animate": "slide-up"
+        },
+        {
+          "type": "button",
+          "uuid": "90196830-1526-4514-a7b3-2dec72870813",
+          "name": "Cool",
+          "text": "Cool",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 28
+            }
+          },
+          "height": {
+            "height": {
+              "value": 44,
+              "unit": "px"
+            }
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$climateMode$",
+          "modes": [
+            {
+              "name": "Cool",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "75872044-e9af-4664-a1c5-a87b69dcd68d",
+              "name": "Set climateMode",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "climateMode",
+              "value": "Cool"
+            }
+          ],
+          "constraintsHorizontal": "right",
+          "constraintsVertical": "bottom",
+          "bottom": "11px",
+          "right": "8px",
+          "animate": "slide-up"
+        }
+      ],
+      "childAnimateDelay": 40
+    }
+  ],
+  "background": {
+    "color": "#095D70",
+    "gradientBackground": {
+      "enabled": true,
+      "value": "linear-gradient(145deg, #107779 0%, #07586B 53%, #123C5A 100%)",
+      "opacity": 100
+    }
+  },
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "parameters": {
+    "insideTemperature": {
+      "type": "number",
+      "defaultValue": 21.5,
+      "currentValue": 21.5
+    }
+  }
+}

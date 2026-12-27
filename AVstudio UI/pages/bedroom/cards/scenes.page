@@ -1,0 +1,337 @@
+{
+  "uuid": "9eba0969-8a00-4d0f-8e8e-10aec3ba8e89",
+  "name": "Bedroom scenes",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Bedroom scenes",
+      "uuid": "b95c8c12-a960-4a7c-8025-0eceb4ae8eec",
+      "elements": [
+        {
+          "type": "button",
+          "uuid": "d0449839-bba6-49cc-95ba-8f14b6ca341b",
+          "name": "Wake up",
+          "text": "Wake up",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "iconName": "LuSunrise",
+          "iconPosition": "left",
+          "iconSize": {
+            "unit": "px",
+            "value": 15
+          },
+          "activeModeIndex": "$bedroomScene$",
+          "modes": [
+            {
+              "name": "Wake up",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "46e7169c-b687-45fd-bd80-a55a44c59a3b",
+              "name": "Set bedroomScene",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "bedroomScene",
+              "value": "Wake up"
+            },
+            {
+              "uid": "617bcb32-17a1-4a87-9566-9957e50989b8",
+              "name": "Set leftLamp",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "leftLamp",
+              "value": "60"
+            },
+            {
+              "uid": "f38fd3b2-925a-4b70-88fe-8c86946d7fbf",
+              "name": "Set rightLamp",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "rightLamp",
+              "value": "60"
+            },
+            {
+              "uid": "d4759d55-e75e-4b97-b64f-1a0bb9364449",
+              "name": "Set nightLight",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "nightLight",
+              "value": "Off"
+            },
+            {
+              "uid": "5b9d2ae7-0c7f-4b1a-b4e9-0334f4e9d6d8",
+              "name": "Set shades",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "shades",
+              "value": "0"
+            },
+            {
+              "uid": "5c142598-2efa-43da-96e9-1c73ebb6acca",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 15
+            }
+          ],
+          "constraintsVertical": "center",
+          "deltaCenterY": "0px",
+          "constraintsHorizontal": "left",
+          "left": "7px",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          }
+        },
+        {
+          "type": "button",
+          "uuid": "edef2485-a8ee-4a26-94f1-71803079ebe5",
+          "name": "Reading",
+          "text": "Reading",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "iconName": "LuBookOpen",
+          "iconPosition": "left",
+          "iconSize": {
+            "unit": "px",
+            "value": 15
+          },
+          "activeModeIndex": "$bedroomScene$",
+          "modes": [
+            {
+              "name": "Reading",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "a6edbb14-f33c-4533-8625-1cc53c93c1c5",
+              "name": "Set bedroomScene",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "bedroomScene",
+              "value": "Reading"
+            },
+            {
+              "uid": "97be6647-467f-464c-8069-04a5fdbecad7",
+              "name": "Set leftLamp",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "leftLamp",
+              "value": "35"
+            },
+            {
+              "uid": "1a75d5ef-3aa1-4445-885c-b1576ff3635c",
+              "name": "Set rightLamp",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "rightLamp",
+              "value": "10"
+            },
+            {
+              "uid": "ed63f232-612a-4ad4-9920-6e294fd0ce08",
+              "name": "Set nightLight",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "nightLight",
+              "value": "10%"
+            },
+            {
+              "uid": "ba408122-514e-4e2f-80c5-32cac332b40f",
+              "name": "Set shades",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "shades",
+              "value": "70"
+            },
+            {
+              "uid": "e8d0e8b0-11b5-4e5f-bf47-0d20e8fdf65f",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 15
+            }
+          ],
+          "constraintsVertical": "center",
+          "deltaCenterY": "0px",
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          }
+        },
+        {
+          "type": "button",
+          "uuid": "edce9989-6566-49fe-8a2e-8eef3b4c5462",
+          "name": "Good night",
+          "text": "Good night",
+          "fontSize": {
+            "unit": "px",
+            "value": 13
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "iconName": "LuMoon",
+          "iconPosition": "left",
+          "iconSize": {
+            "unit": "px",
+            "value": 15
+          },
+          "activeModeIndex": "$bedroomScene$",
+          "modes": [
+            {
+              "name": "Good night",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "aafa4df7-eb97-42fe-b2b5-87502360bb5b",
+              "name": "Set bedroomScene",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "bedroomScene",
+              "value": "Good night"
+            },
+            {
+              "uid": "9a1bec69-a564-4f64-a02f-845d73304956",
+              "name": "Set leftLamp",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "leftLamp",
+              "value": "0"
+            },
+            {
+              "uid": "462688ae-f4e0-469e-ab09-eeb81381f31e",
+              "name": "Set rightLamp",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "rightLamp",
+              "value": "0"
+            },
+            {
+              "uid": "8df52557-81d6-4b55-8bc2-8aff1472e120",
+              "name": "Set nightLight",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "nightLight",
+              "value": "10%"
+            },
+            {
+              "uid": "32a927f2-161f-445d-a509-9fdc664dfcae",
+              "name": "Set shades",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "shades",
+              "value": "100"
+            },
+            {
+              "uid": "40029026-1ab5-40b8-b361-23b829c6731e",
+              "name": "Play Success",
+              "behaviour": "onClick",
+              "type": "audio",
+              "value": true,
+              "audioSrcPath": "predefined/success.mp3",
+              "audioLoop": false,
+              "audioVolumePercent": 10
+            }
+          ],
+          "constraintsVertical": "center",
+          "deltaCenterY": "0px",
+          "constraintsHorizontal": "right",
+          "right": "7px",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 31.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 94.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 46
+            }
+          }
+        }
+      ],
+      "childAnimate": "slide-up",
+      "childAnimateDelay": 60
+    }
+  ],
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "background": {
+    "color": "transparent"
+  }
+}

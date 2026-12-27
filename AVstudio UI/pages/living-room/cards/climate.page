@@ -1,0 +1,146 @@
+{
+  "uuid": "deddc431-3edf-47b0-9cfa-bd7a7a45f8df",
+  "name": "Climate",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Climate",
+      "uuid": "69e1cfa0-4baa-405e-9809-0b4b6c0d7834",
+      "elements": [
+        {
+          "uuid": "e9b65731-acba-4bdf-a995-a8a880ebc36a",
+          "type": "text",
+          "name": "Heading",
+          "text": "<p><strong>Climate</strong></p>",
+          "textColor": "#FFFFFF",
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "top": "0px",
+          "constraintsVertical": "top",
+          "fontSize": {
+            "unit": "cqmin",
+            "value": 7.5
+          }
+        },
+        {
+          "uuid": "0717382e-3b45-46f9-97c3-b506d0793657",
+          "type": "text",
+          "name": "Current temperature",
+          "text": "<p>Inside <parameter name=\"insideTemperature\">Default</parameter>°C &nbsp; · &nbsp; Auto</p>",
+          "textColor": "#FFFFFF",
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "top": "10cqh",
+          "constraintsVertical": "top",
+          "fontSize": {
+            "unit": "px",
+            "value": 12
+          }
+        },
+        {
+          "uuid": "4850264d-8887-4dab-a977-3a4c64ccdde3",
+          "type": "roundSlider",
+          "name": "Set temperature",
+          "variant": "horseshoe",
+          "minValue": 16,
+          "maxValue": 28,
+          "valueStep": 0.1,
+          "value_direct": "$temperature$",
+          "trackSize": 3,
+          "handleSize": 21,
+          "actions": [
+            {
+              "uid": "90c67cab-abcb-471d-8151-964bd8229cfe",
+              "name": "Set temperature",
+              "type": "v",
+              "behaviour": "onChange",
+              "attachedVariableName": "temperature",
+              "value": "",
+              "onChangeActionUseCustomValue": false
+            }
+          ],
+          "left": "0px",
+          "constraintsHorizontal": "left",
+          "top": "19cqh",
+          "bottom": "-4cqh",
+          "constraintsVertical": "both",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 100
+            }
+          },
+          "startColor": "rgba(2, 69, 163, 1)",
+          "endColor": "rgba(255, 13, 0, 1)"
+        },
+        {
+          "uuid": "dcf668c5-eeab-4983-a5a2-0dfd7d22c2cb",
+          "type": "text",
+          "name": "Target temperature",
+          "text": "<p><strong><varNumber variableName=\"temperature\"/>°</strong></p>",
+          "textColor": "#FFFFFF",
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "deltaCenterY": "7.5cqh",
+          "constraintsVertical": "center",
+          "fontSize": {
+            "unit": "cqmin",
+            "value": 13
+          }
+        },
+        {
+          "uuid": "a495c28f-d0bc-4cb0-bce8-7240e1fc6da3",
+          "type": "text",
+          "name": "Label",
+          "text": "Set temperature",
+          "textColor": "#FFFFFF",
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "deltaCenterY": "18.5cqh",
+          "constraintsVertical": "center",
+          "fontSize": {
+            "unit": "px",
+            "value": 12
+          }
+        },
+        {
+          "uuid": "7327ea49-44b2-431b-9f4b-70f104e6d370",
+          "type": "text",
+          "name": "Minimum",
+          "text": "16°",
+          "textColor": "#FFFFFF",
+          "deltaCenterX": "-39px",
+          "constraintsHorizontal": "center",
+          "bottom": "1cqh",
+          "constraintsVertical": "bottom",
+          "fontSize": {
+            "unit": "px",
+            "value": 12
+          }
+        },
+        {
+          "uuid": "fe4e7e48-2a10-4e72-b4db-65122123da62",
+          "type": "text",
+          "name": "Maximum",
+          "text": "28°",
+          "textColor": "#FFFFFF",
+          "deltaCenterX": "39px",
+          "constraintsHorizontal": "center",
+          "bottom": "1cqh",
+          "constraintsVertical": "bottom",
+          "fontSize": {
+            "unit": "px",
+            "value": 12
+          }
+        }
+      ]
+    }
+  ],
+  "parameters": {
+    "insideTemperature": {
+      "type": "number",
+      "defaultValue": 21.5,
+      "currentValue": 21.5
+    }
+  }
+}

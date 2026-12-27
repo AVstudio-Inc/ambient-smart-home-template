@@ -1,0 +1,336 @@
+{
+  "uuid": "c552ce7d-96f1-43cf-a204-dfe6409fd420",
+  "name": "Shades",
+  "layout": "fixed",
+  "containers": [
+    {
+      "name": "Shades",
+      "uuid": "c82a5b0f-9d79-4a9d-8fb4-5c9587acee3f",
+      "elements": [
+        {
+          "uuid": "2db23725-ff66-48e8-8939-fc36fb53a213",
+          "type": "text",
+          "name": "Shades",
+          "text": "<p>Shades</p>",
+          "left": "17px",
+          "constraintsHorizontal": "left",
+          "top": "10px",
+          "constraintsVertical": "top",
+          "fontSize": {
+            "unit": "px",
+            "value": 20
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "1f110fdb-6cb8-4d33-a751-f1f8ee7e414b",
+          "type": "text",
+          "name": "Shades closed",
+          "text": "<p><strong><varNumber variableName=\"shades\"/></strong>%</p>",
+          "left": "15px",
+          "constraintsHorizontal": "left",
+          "deltaCenterY": "-28px",
+          "constraintsVertical": "center",
+          "fontSize": {
+            "unit": "px",
+            "value": 42
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 26
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "ce32e828-2f92-40c4-ab6d-e0ae7ba02eff",
+          "type": "text",
+          "name": "Shades details",
+          "text": "Closed",
+          "right": "15px",
+          "constraintsHorizontal": "right",
+          "deltaCenterY": "-28px",
+          "constraintsVertical": "center",
+          "fontSize": {
+            "unit": "px",
+            "value": 14
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 11
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "f59da4e3-7fe1-47c5-93e6-f76fdd3bd031",
+          "type": "text",
+          "name": "Shades icon",
+          "text": "",
+          "iconName": "LuBlinds",
+          "iconSize": {
+            "value": 18,
+            "unit": "px"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderStyle": "solid",
+            "borderColor": "transparent",
+            "borderRadius": 50
+          },
+          "background": {
+            "color": "color-mix(in srgb, var(--av-project-brandColor) 10%, white)"
+          },
+          "right": "14px",
+          "constraintsHorizontal": "right",
+          "top": "10px",
+          "constraintsVertical": "top",
+          "width": {
+            "width": {
+              "unit": "px",
+              "value": 35
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 35
+            }
+          },
+          "iconPosition": "top",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "width": {
+                  "width": {
+                    "unit": "px",
+                    "value": 25
+                  }
+                },
+                "height": {
+                  "height": {
+                    "unit": "px",
+                    "value": 25
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "442efd01-5f28-43f0-ad2d-a372b8682b6a",
+          "type": "shadesCompact",
+          "name": "Curtains",
+          "variant": "dual",
+          "minValue": 0,
+          "maxValue": 100,
+          "directValue": "$shades$",
+          "handleSize": 44,
+          "handleThickness": 3,
+          "actions": [
+            {
+              "uid": "2635c636-fef3-464b-a02d-0927df1c12a8",
+              "name": "Set shades",
+              "behaviour": "onChange",
+              "signalName_signal": "",
+              "signalName_signal2": "",
+              "type": "v",
+              "attachedVariableName": "shades",
+              "onChangeActionUseCustomValue": false
+            }
+          ],
+          "left": "17px",
+          "right": "17px",
+          "constraintsHorizontal": "both",
+          "deltaCenterY": "19px",
+          "constraintsVertical": "center",
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 20.0
+            },
+            "maxHeight": {
+              "unit": "px",
+              "value": 44
+            }
+          }
+        },
+        {
+          "type": "button",
+          "name": "Shades Close",
+          "uuid": "b6996aa9-9f3f-46ce-a554-064844a81037",
+          "text": "Close",
+          "actions": [
+            {
+              "type": "v",
+              "uid": "206659cc-2d68-47e1-ba0d-6e286ad09e15",
+              "behaviour": "onPress",
+              "name": "Set shades",
+              "attachedVariableName": "shades",
+              "value": "100"
+            }
+          ],
+          "left": "15px",
+          "constraintsHorizontal": "left",
+          "bottom": "13px",
+          "constraintsVertical": "bottom",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 26.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 18.0
+            }
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "background": {
+            "color": "color-mix(in srgb, var(--av-project-brandColor) 11%, white)"
+          },
+          "animate": "slide-up"
+        },
+        {
+          "type": "button",
+          "name": "Shades 50%",
+          "uuid": "cc470788-5873-4233-8043-6b570ebde305",
+          "text": "50%",
+          "actions": [
+            {
+              "type": "v",
+              "uid": "fc37fc6a-03d2-4f6b-9935-0077f7e49848",
+              "behaviour": "onPress",
+              "name": "Set shades",
+              "attachedVariableName": "shades",
+              "value": "50"
+            }
+          ],
+          "deltaCenterX": "0px",
+          "constraintsHorizontal": "center",
+          "bottom": "13px",
+          "constraintsVertical": "bottom",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 26.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 18.0
+            }
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "background": {
+            "color": "color-mix(in srgb, var(--av-project-brandColor) 11%, white)"
+          },
+          "animate": "slide-up"
+        },
+        {
+          "type": "button",
+          "name": "Shades Open",
+          "uuid": "3d01a377-a2b4-4e4f-88e8-079c33db57fb",
+          "text": "Open",
+          "actions": [
+            {
+              "type": "v",
+              "uid": "9207355e-d13b-4397-8a84-65cd057d7230",
+              "behaviour": "onPress",
+              "name": "Set shades",
+              "attachedVariableName": "shades",
+              "value": "0"
+            }
+          ],
+          "right": "15px",
+          "constraintsHorizontal": "right",
+          "bottom": "13px",
+          "constraintsVertical": "bottom",
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 26.0
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "%",
+              "value": 18.0
+            }
+          },
+          "paddingOptions": {
+            "padding": {
+              "unit": "px",
+              "value": 0
+            }
+          },
+          "fontSize": {
+            "value": 12,
+            "unit": "px"
+          },
+          "background": {
+            "color": "color-mix(in srgb, var(--av-project-brandColor) 11%, white)"
+          },
+          "animate": "slide-up"
+        }
+      ],
+      "childAnimateDelay": 40
+    }
+  ],
+  "background": {
+    "color": "#ffffff"
+  },
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  }
+}

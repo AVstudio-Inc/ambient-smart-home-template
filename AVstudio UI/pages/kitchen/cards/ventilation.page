@@ -1,0 +1,400 @@
+{
+  "uuid": "458edc00-b433-42f8-8038-8e868c99ebb4",
+  "name": "Ventilation",
+  "layout": "responsive",
+  "containers": [
+    {
+      "name": "Fan speed",
+      "uuid": "052dc7fe-4a33-484f-9569-24669bc01476",
+      "flow": "column",
+      "align": "center",
+      "distribution": "center",
+      "elements": [
+        {
+          "uuid": "d1b6de28-f2ae-4376-aac7-015bebb2db45",
+          "name": "Hood fan",
+          "type": "text",
+          "text": "",
+          "textColor": "#f6d7ec",
+          "iconName": "LuFan",
+          "iconSize": {
+            "unit": "px",
+            "value": 53
+          },
+          "iconPosition": "top",
+          "activeModeIndex": "$fanSpeed$",
+          "modes": [
+            {
+              "name": "Level 1",
+              "modeProps": {
+                "useImageAsIcon": true,
+                "iconImageData": {
+                  "imgPath": "assets/images/hood-fan-low.svg",
+                  "useExternalUrl": false,
+                  "fillType": "contain",
+                  "isLazyLoad": false
+                }
+              }
+            },
+            {
+              "name": "Level 2",
+              "modeProps": {
+                "useImageAsIcon": true,
+                "iconImageData": {
+                  "imgPath": "assets/images/hood-fan-mid.svg",
+                  "useExternalUrl": false,
+                  "fillType": "contain",
+                  "isLazyLoad": false
+                }
+              }
+            },
+            {
+              "name": "Level 3",
+              "modeProps": {
+                "useImageAsIcon": true,
+                "iconImageData": {
+                  "imgPath": "assets/images/hood-fan-high.svg",
+                  "useExternalUrl": false,
+                  "fillType": "contain",
+                  "isLazyLoad": false
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "a333090c-d1e6-4e69-9299-2b772ec80159",
+          "type": "text",
+          "name": "Current value",
+          "text": "<p><varString variableName=\"fanSpeed\">Level 2</varString></p>",
+          "textColor": "#FFFFFF",
+          "fontSize": {
+            "value": 41,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 32
+                }
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "c17d0289-da36-4e6e-842e-0b3b82bfc92b",
+          "name": "Cooktop hood",
+          "type": "text",
+          "text": "Cooktop hood",
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "textColor": "#dbe3e9",
+          "iconName": "",
+          "iconSize": {
+            "value": 20,
+            "unit": "px"
+          },
+          "iconPosition": "left",
+          "activeModeIndex": "$avstudio_isPortrait$",
+          "modes": [
+            {
+              "name": "Portrait",
+              "modeProps": {
+                "fontSize": {
+                  "unit": "px",
+                  "value": 13
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "paddingOptions": {
+        "padding": {
+          "unit": "px",
+          "value": 0
+        }
+      },
+      "gap": {
+        "unit": "px",
+        "value": 6
+      }
+    },
+    {
+      "name": "Speed buttons",
+      "uuid": "a37e5aa2-7539-4ba8-b0df-416054b73482",
+      "flow": "row",
+      "align": "center",
+      "distribution": "center",
+      "elements": [
+        {
+          "type": "button",
+          "uuid": "3e502fc7-2ef0-4065-a9b2-7e6c100a3d7c",
+          "name": "Fan Off",
+          "text": "Off",
+          "fontSize": {
+            "unit": "px",
+            "value": 14
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$fanSpeed$",
+          "modes": [
+            {
+              "name": "Off",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "1734378b-b870-480b-b9f8-05a9cdd538c6",
+              "name": "Set fanSpeed",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "fanSpeed",
+              "value": "Off"
+            }
+          ],
+          "background": {
+            "color": "#FFFFFF"
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 21
+            },
+            "maxWidth": {
+              "unit": "px",
+              "value": 57
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 49
+            }
+          }
+        },
+        {
+          "type": "button",
+          "uuid": "eda39da1-2b30-4458-ac94-e2897e12cb10",
+          "name": "Fan Low",
+          "text": "Low",
+          "fontSize": {
+            "unit": "px",
+            "value": 14
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$fanSpeed$",
+          "modes": [
+            {
+              "name": "Level 1",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "fecfddeb-6d01-4a31-92f0-bf4ea98ec269",
+              "name": "Set fanSpeed",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "fanSpeed",
+              "value": "Level 1"
+            }
+          ],
+          "background": {
+            "color": "#FFFFFF"
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 21
+            },
+            "maxWidth": {
+              "unit": "px",
+              "value": 57
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 49
+            }
+          }
+        },
+        {
+          "type": "button",
+          "uuid": "502147a3-9d13-4895-ab79-df4747578662",
+          "name": "Fan Mid",
+          "text": "Mid",
+          "fontSize": {
+            "unit": "px",
+            "value": 14
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$fanSpeed$",
+          "modes": [
+            {
+              "name": "Level 2",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "6f7a9276-6c19-4de7-a0fa-0cf4cbc2eb34",
+              "name": "Set fanSpeed",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "fanSpeed",
+              "value": "Level 2"
+            }
+          ],
+          "background": {
+            "color": "#FFFFFF"
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 21
+            },
+            "maxWidth": {
+              "unit": "px",
+              "value": 57
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 49
+            }
+          }
+        },
+        {
+          "type": "button",
+          "uuid": "e90c0f2a-c101-482a-8f60-f52b62e1b513",
+          "name": "Fan High",
+          "text": "High",
+          "fontSize": {
+            "unit": "px",
+            "value": 14
+          },
+          "isPressed": false,
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "activeModeIndex": "$fanSpeed$",
+          "modes": [
+            {
+              "name": "Level 3",
+              "modeProps": {
+                "isPressed": true
+              }
+            }
+          ],
+          "actions": [
+            {
+              "uid": "e99cabce-c5f1-40ca-bf0b-9d204e1f0880",
+              "name": "Set fanSpeed",
+              "type": "v",
+              "behaviour": "onPress",
+              "attachedVariableName": "fanSpeed",
+              "value": "Level 3"
+            }
+          ],
+          "background": {
+            "color": "#FFFFFF"
+          },
+          "width": {
+            "width": {
+              "unit": "%",
+              "value": 21
+            },
+            "maxWidth": {
+              "unit": "px",
+              "value": 57
+            }
+          },
+          "height": {
+            "height": {
+              "unit": "px",
+              "value": 49
+            }
+          }
+        }
+      ],
+      "paddingOptions": {
+        "padding": {
+          "unit": "px",
+          "value": 0
+        },
+        "paddingBottom": {
+          "unit": "px",
+          "value": 17
+        }
+      },
+      "gap": {
+        "unit": "px",
+        "value": 6
+      },
+      "size": {
+        "unit": "px",
+        "value": 70,
+        "manualMode": true
+      },
+      "childAnimate": "slide-up",
+      "childAnimateDelay": 60
+    }
+  ],
+  "background": {
+    "color": "#211f31",
+    "gradientBackground": {
+      "enabled": true,
+      "value": "linear-gradient(140deg, #493848 0%, #211f31 100%)",
+      "opacity": 100
+    }
+  },
+  "border": {
+    "useBorder": true,
+    "borderWidth": 0,
+    "borderStyle": "solid",
+    "borderColor": "transparent",
+    "borderRadius": 34
+  },
+  "flow": "column",
+  "gap": {
+    "unit": "px",
+    "value": 0
+  }
+}
