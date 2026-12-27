@@ -25,6 +25,7 @@
     "tablet",
     "large"
   ],
+  "fullyAdaptive": true,
   "galleryPages": [
     "pages/bedroom/bedroom.page",
     "pages/kitchen/kitchen.page"
