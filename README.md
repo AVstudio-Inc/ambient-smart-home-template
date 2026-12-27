@@ -1,4 +1,4 @@
-# Smart Home for AVstudio
+# Ambient — Smart Home
 
 Explore three rooms with the Sunrise theme. Try **Evening** in Living Room, adjust the shades, then open Kitchen and start the cooking timer. Return to Living Room to see how the rooms share state.
 

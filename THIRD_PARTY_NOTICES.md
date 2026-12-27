@@ -1,4 +1,4 @@
-# Smart Home credits and usage
+# Ambient — Smart Home credits and usage
 
 The [MIT license](LICENSE) covers the original template code and configuration. Third-party works retain their own terms. The AVstudio name and logo identify AVstudio Inc. The template license does not grant trademark rights.
 

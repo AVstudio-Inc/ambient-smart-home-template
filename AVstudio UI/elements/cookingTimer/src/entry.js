@@ -100,7 +100,7 @@ button{padding:0 9px;min-width:59px}
         presets = "5,10,15,30",
       } = props || {};
       this.q("h2").textContent = heading;
-      const key = "smartHome.cookingTimer." + minutes;
+      const key = "ambientSmartHome.cookingTimer." + minutes;
       if (this.key !== key) {
         this.stop();
         this.key = key;
