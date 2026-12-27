@@ -17,6 +17,8 @@
     "animations",
     "video-background",
     "custom-elements",
+    "charts",
+    "timers",
     "autonomic"
   ],
   "coverPage": "pages/living-room/living-room.page",
@@ -25,7 +27,6 @@
     "tablet",
     "large"
   ],
-  "fullyAdaptive": true,
   "galleryPages": [
     "pages/bedroom/bedroom.page",
     "pages/kitchen/kitchen.page"
