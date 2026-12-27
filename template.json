@@ -14,11 +14,15 @@
     "climate",
     "shades",
     "audio",
-    "responsive",
     "animations",
     "video-background",
     "custom-elements",
     "autonomic"
   ],
-  "coverPage": "pages/living-room/living-room.page"
+  "coverPage": "pages/living-room/living-room.page",
+  "screens": [
+    "phone",
+    "tablet",
+    "large"
+  ]
 }
