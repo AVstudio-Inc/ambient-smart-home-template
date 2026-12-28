@@ -20,9 +20,9 @@ jobs:
       contents: write
       pages: write
       id-token: write
-    uses: AVstudio-Inc/avstudio-templates/.github/workflows/publish-template.yml@ed36bf747659222c53f77b4a917502e831949db5
+    uses: AVstudio-Inc/avstudio-templates/.github/workflows/publish-template.yml@e94c7d7835c04a127a81734852e9291e680138bb
     with:
-      registry_ref: ed36bf747659222c53f77b4a917502e831949db5
+      registry_ref: e94c7d7835c04a127a81734852e9291e680138bb
       tag: ${{ inputs.tag }}
       record_sha256: ${{ inputs.record_sha256 }}
       publish: ${{ inputs.publish }}
