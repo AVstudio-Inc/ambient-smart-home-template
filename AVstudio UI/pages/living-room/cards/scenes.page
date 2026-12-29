@@ -53,6 +53,14 @@
               "value": "22.5"
             },
             {
+              "uid": "451f841c-8673-4d84-98eb-0e02ff351dc5",
+              "type": "rgbBacklight",
+              "behaviour": "onPress",
+              "name": "Set RGB Backlight",
+              "rgbBacklightMode": "setColorAndTurnOn",
+              "value": "#00B8D4"
+            },
+            {
               "uid": "cfbc9b67-1d12-5355-8c8f-49a47def0ae8",
               "name": "Play Success",
               "behaviour": "onClick",
@@ -68,7 +76,20 @@
             {
               "name": "Morning",
               "modeProps": {
-                "isPressed": true
+                "background": {
+                  "color": "#00647A",
+                  "gradientBackground": {
+                    "enabled": true,
+                    "value": "linear-gradient(155deg, #108399, #00647A)",
+                    "opacity": 100
+                  }
+                },
+                "border": {
+                  "useBorder": true,
+                  "borderColor": "#00647A"
+                },
+                "textColor": "#ffffff",
+                "iconColor": "#ffffff"
               }
             }
           ],
@@ -149,6 +170,14 @@
               "value": "23"
             },
             {
+              "uid": "a507abc5-847f-4b9d-a0da-b03da34e45f3",
+              "type": "rgbBacklight",
+              "behaviour": "onPress",
+              "name": "Set RGB Backlight",
+              "rgbBacklightMode": "setColorAndTurnOn",
+              "value": "#FF8A32"
+            },
+            {
               "uid": "e34ef498-adda-5e66-aaa2-718ed1a5b4fc",
               "name": "Play Success",
               "behaviour": "onClick",
@@ -164,7 +193,20 @@
             {
               "name": "Evening",
               "modeProps": {
-                "isPressed": true
+                "background": {
+                  "color": "#A2460C",
+                  "gradientBackground": {
+                    "enabled": true,
+                    "value": "linear-gradient(155deg, #C66721, #A2460C)",
+                    "opacity": 100
+                  }
+                },
+                "border": {
+                  "useBorder": true,
+                  "borderColor": "#A2460C"
+                },
+                "textColor": "#ffffff",
+                "iconColor": "#ffffff"
               }
             }
           ],
@@ -245,6 +287,14 @@
               "value": "18"
             },
             {
+              "uid": "3e03c318-dbc0-4ab3-b857-d636c7b9605d",
+              "type": "rgbBacklight",
+              "behaviour": "onPress",
+              "name": "Set RGB Backlight",
+              "rgbBacklightMode": "setColorAndTurnOn",
+              "value": "#7C3AED"
+            },
+            {
               "uid": "63c6390d-aa28-52a4-971a-f37a428b5eed",
               "name": "Play Success",
               "behaviour": "onClick",
@@ -260,7 +310,20 @@
             {
               "name": "Away",
               "modeProps": {
-                "isPressed": true
+                "background": {
+                  "color": "#6032B6",
+                  "gradientBackground": {
+                    "enabled": true,
+                    "value": "linear-gradient(155deg, #8050DF, #6032B6)",
+                    "opacity": 100
+                  }
+                },
+                "border": {
+                  "useBorder": true,
+                  "borderColor": "#6032B6"
+                },
+                "textColor": "#ffffff",
+                "iconColor": "#ffffff"
               }
             }
           ],

@@ -34,11 +34,15 @@ Open `pages/living-room/cards/scenes.page`, select a button and open Actions. Ea
 sets four variables and plays Success at the volume on its audio action. Manual adjustments
 keep the last scene highlighted. Press a scene again to restore its values.
 
-| Scene | Brightness | Shade position | Target |
-| --- | ---: | ---: | ---: |
-| Morning | 75% | 0% | 22.5°C |
-| Evening | 35% | 75% | 23.0°C |
-| Away | 0% | 100% | 18.0°C |
+On an AVS-10 or AVS-15, pressing a scene also turns on the panel’s RGB backlight.
+Edit the **RGB Backlight** action to change the light color and the button’s matching
+mode to change its gradient. In a browser, the button changes color and the hardware action is skipped.
+
+| Scene | Brightness | Shade position | Target | Panel backlight |
+| --- | ---: | ---: | ---: | --- |
+| Morning | 75% | 0% | 22.5°C | Turquoise `#00B8D4` |
+| Evening | 35% | 75% | 23.0°C | Amber `#FF8A32` |
+| Away | 0% | 100% | 18.0°C | Violet `#7C3AED` |
 
 ## Edit a card
 
