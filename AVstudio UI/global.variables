@@ -69,5 +69,20 @@
     "type": "string",
     "defaultValue": "Cooking",
     "currentValue": "Cooking"
+  },
+  "roomVideo": {
+    "type": "string",
+    "currentValue": "assets/video/rain.mp4",
+    "defaultValue": "assets/video/rain.mp4"
+  },
+  "roomOpacity": {
+    "type": "number",
+    "currentValue": 31,
+    "defaultValue": 31
+  },
+  "roomGradient": {
+    "type": "string",
+    "currentValue": "radial-gradient(circle, rgba(0,0,0,0.37) 0%, rgba(0,0,0,0.86) 100%)",
+    "defaultValue": "radial-gradient(circle, rgba(0,0,0,0.37) 0%, rgba(0,0,0,0.86) 100%)"
   }
 }

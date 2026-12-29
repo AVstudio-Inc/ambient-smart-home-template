@@ -1,0 +1,169 @@
+{
+  "uuid": "65ce9596-e392-46a0-ae8f-592cb2b53e62",
+  "name": "Header",
+  "cssClass": "header",
+  "layout": "custom",
+  "flow": "column",
+  "containers": [
+    {
+      "uuid": "64993217-7031-448d-80c9-c3957319b3b1",
+      "name": "AVstudio",
+      "cssClass": "container brand",
+      "elements": [
+        {
+          "uuid": "e0863dd5-910f-4525-b717-b9b5a384ec6b",
+          "type": "image",
+          "name": "AVstudio logo",
+          "cssClass": "image",
+          "imgPath": "assets/images/avstudio.svg",
+          "useExternalUrl": false,
+          "variant": "simple",
+          "fillType": "contain",
+          "width": {
+            "width": {
+              "value": 148,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 58,
+              "unit": "px"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "e0a116f2-88c4-4473-9b43-e605c1400279",
+      "name": "Room selector",
+      "cssClass": "selector",
+      "elements": [
+        {
+          "uuid": "e2cd154f-4aca-497f-8d1f-4c241e5d2a0d",
+          "type": "button",
+          "name": "Choose room",
+          "cssClass": "notch",
+          "iconName": "LuChevronDown",
+          "iconPosition": "right",
+          "iconColor": "#ffffff",
+          "textColor": "#ffffff",
+          "iconSize": {
+            "value": 19,
+            "unit": "px"
+          },
+          "actions": [
+            {
+              "uid": "fba1942c-d51d-44f7-82f9-5818f101d823",
+              "name": "Choose room",
+              "type": "o",
+              "behaviour": "onClick",
+              "overlayPlacement": "fullscreen",
+              "overlayAnimation": "slide-down",
+              "overlayAttachedSubpage": "pages/shared/room-picker.page",
+              "showMask": true,
+              "showCloseButton": false
+            }
+          ],
+          "background": {
+            "color": "#181818"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderTopLeftRadius": 0,
+            "borderTopRightRadius": 0,
+            "borderBottomLeftRadius": 24,
+            "borderBottomRightRadius": 24
+          },
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "text": "Rooms",
+          "activeModeIndex": "$avstudio_currentPage$",
+          "modes": [
+            {
+              "name": "living-room/living-room.page",
+              "modeProps": {
+                "text": "Living Room"
+              }
+            },
+            {
+              "name": "bedroom/bedroom.page",
+              "modeProps": {
+                "text": "Bedroom"
+              }
+            },
+            {
+              "name": "kitchen/kitchen.page",
+              "modeProps": {
+                "text": "Kitchen"
+              }
+            }
+          ],
+          "fontSize": {
+            "value": 17,
+            "unit": "px"
+          },
+          "gap": {
+            "value": 12,
+            "unit": "px"
+          },
+          "width": {
+            "width": {
+              "value": 228,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 50,
+              "unit": "px"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "6fe28182-5044-4501-b73b-4985ebc899d1",
+      "name": "Weather",
+      "cssClass": "container weather",
+      "elements": [
+        {
+          "uuid": "739ff109-c97d-4efc-9109-5baa2f0b2b3f",
+          "type": "text",
+          "name": "Outdoor temperature",
+          "cssClass": "text outside",
+          "text": "<p>Outside &nbsp; <strong>18°C</strong></p>",
+          "iconName": "LuCloudSun",
+          "iconPosition": "left",
+          "iconSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "fontSize": {
+            "value": 16,
+            "unit": "px"
+          },
+          "textColor": "#FFFFFF"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "uid": "e13c2a0e-ed58-4a4a-b304-50fc15d5bd90",
+      "name": "Choose room",
+      "type": "o",
+      "behaviour": "onSwipeDown",
+      "overlayPlacement": "fullscreen",
+      "overlayAnimation": "slide-down",
+      "overlayAttachedSubpage": "pages/shared/room-picker.page",
+      "showMask": true,
+      "showCloseButton": false
+    }
+  ]
+}

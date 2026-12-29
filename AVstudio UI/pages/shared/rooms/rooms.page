@@ -1,0 +1,368 @@
+{
+  "uuid": "4a1540df-40d4-4747-9529-d6fccbc35e56",
+  "name": "Rooms",
+  "cssClass": "rooms",
+  "layout": "custom",
+  "flow": "column",
+  "containers": [
+    {
+      "uuid": "7a3399ac-16be-41bc-8a42-5c8abde4d239",
+      "name": "Title",
+      "cssClass": "heading",
+      "elements": [
+        {
+          "uuid": "b6120788-b99c-404c-bfe8-4e40e4be08d5",
+          "type": "image",
+          "name": "AVstudio logo",
+          "cssClass": "logo",
+          "imgPath": "assets/images/avstudio.svg",
+          "useExternalUrl": false,
+          "variant": "simple",
+          "fillType": "contain",
+          "width": {
+            "width": {
+              "value": 148,
+              "unit": "px"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 58,
+              "unit": "px"
+            }
+          }
+        },
+        {
+          "uuid": "5aacb8ab-d8d4-43ec-aa65-28ea6ce59877",
+          "type": "text",
+          "name": "Rooms",
+          "cssClass": "title",
+          "text": "Rooms",
+          "textColor": "#ffffff",
+          "fontSize": {
+            "value": 32,
+            "unit": "px"
+          }
+        },
+        {
+          "uuid": "2486cebf-da2a-4573-83c9-4102f4cf5366",
+          "type": "button",
+          "name": "Close rooms",
+          "cssClass": "closeRooms",
+          "iconName": "LuX",
+          "iconPosition": "right",
+          "iconColor": "#ffffff",
+          "textColor": "#ffffff",
+          "iconSize": {
+            "value": 26,
+            "unit": "px"
+          },
+          "actions": [
+            {
+              "uid": "91d3dcf7-19b7-4233-8721-5d07a9725060",
+              "name": "Close rooms",
+              "type": "co",
+              "behaviour": "onClick"
+            }
+          ],
+          "background": {
+            "color": "rgba(255,255,255,0.10)"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0,
+            "borderRadius": 24
+          },
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "2d6755e7-130c-4b2f-9882-ef0283b3c79f",
+      "name": "Living Room",
+      "cssClass": "room",
+      "elements": [
+        {
+          "uuid": "7d3b0996-8bb7-43ea-ab88-96f223d4760d",
+          "type": "image",
+          "name": "Living Room photo",
+          "cssClass": "photo",
+          "imgPath": "assets/images/living-room.jpg",
+          "variant": "simple",
+          "fillType": "cover",
+          "useExternalUrl": false,
+          "border": {
+            "useBorder": true,
+            "borderRadius": 12,
+            "borderWidth": 0
+          }
+        },
+        {
+          "uuid": "afafe3d4-90c7-48fc-8e9c-019d3fad315a",
+          "type": "button",
+          "name": "Living Room",
+          "cssClass": "destination",
+          "iconName": "LuArrowRight",
+          "iconPosition": "right",
+          "iconColor": "#ffffff",
+          "textColor": "#ffffff",
+          "iconSize": {
+            "value": 26,
+            "unit": "px"
+          },
+          "actions": [
+            {
+              "uid": "47023e3a-c077-41ee-a2e1-967185aacf5a",
+              "name": "Close rooms",
+              "type": "co",
+              "behaviour": "onClick"
+            },
+            {
+              "uid": "02dcbc26-148c-4fc9-95b1-2e47cb2f71a0",
+              "name": "Open Living Room",
+              "type": "r",
+              "behaviour": "onClick",
+              "pageFlipTarget": "pages/living-room/living-room.page"
+            }
+          ],
+          "background": {
+            "color": "transparent"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0
+          },
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "text": "Living Room",
+          "fontSize": {
+            "value": 56,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_currentPage$",
+          "modes": [
+            {
+              "name": "living-room/living-room.page",
+              "modeProps": {
+                "iconName": "LuCheck",
+                "textColor": "#9df4ec",
+                "iconColor": "#9df4ec"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uuid": "6fde7bcb-1425-493c-9eee-19452deb752b",
+      "name": "Bedroom",
+      "cssClass": "room",
+      "elements": [
+        {
+          "uuid": "ae948da5-ab58-4030-839d-b1e9612788f7",
+          "type": "image",
+          "name": "Bedroom photo",
+          "cssClass": "photo",
+          "imgPath": "assets/images/bedroom.jpg",
+          "variant": "simple",
+          "fillType": "cover",
+          "useExternalUrl": false,
+          "border": {
+            "useBorder": true,
+            "borderRadius": 12,
+            "borderWidth": 0
+          }
+        },
+        {
+          "uuid": "6c956a1b-df53-4d28-9ce8-6ab5ce31fd06",
+          "type": "button",
+          "name": "Bedroom",
+          "cssClass": "destination",
+          "iconName": "LuArrowRight",
+          "iconPosition": "right",
+          "iconColor": "#ffffff",
+          "textColor": "#ffffff",
+          "iconSize": {
+            "value": 26,
+            "unit": "px"
+          },
+          "actions": [
+            {
+              "uid": "86221d26-02d6-4379-af94-63ff979b18be",
+              "name": "Close rooms",
+              "type": "co",
+              "behaviour": "onClick"
+            },
+            {
+              "uid": "7bb9cbcd-b258-4ba8-a0e0-ddc9d1a781f1",
+              "name": "Open Bedroom",
+              "type": "r",
+              "behaviour": "onClick",
+              "pageFlipTarget": "pages/bedroom/bedroom.page"
+            }
+          ],
+          "background": {
+            "color": "transparent"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0
+          },
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "text": "Bedroom",
+          "fontSize": {
+            "value": 56,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_currentPage$",
+          "modes": [
+            {
+              "name": "bedroom/bedroom.page",
+              "modeProps": {
+                "iconName": "LuCheck",
+                "textColor": "#9df4ec",
+                "iconColor": "#9df4ec"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uuid": "86398ada-d626-414f-b4ce-e28d726f28f2",
+      "name": "Kitchen",
+      "cssClass": "room",
+      "elements": [
+        {
+          "uuid": "06c949df-d6f2-4445-ab30-fd8fcdcdd675",
+          "type": "image",
+          "name": "Kitchen photo",
+          "cssClass": "photo",
+          "imgPath": "assets/images/kitchen.jpg",
+          "variant": "simple",
+          "fillType": "cover",
+          "useExternalUrl": false,
+          "border": {
+            "useBorder": true,
+            "borderRadius": 12,
+            "borderWidth": 0
+          }
+        },
+        {
+          "uuid": "cb104627-d5f7-4a54-b2b8-b711a854b3f6",
+          "type": "button",
+          "name": "Kitchen",
+          "cssClass": "destination",
+          "iconName": "LuArrowRight",
+          "iconPosition": "right",
+          "iconColor": "#ffffff",
+          "textColor": "#ffffff",
+          "iconSize": {
+            "value": 26,
+            "unit": "px"
+          },
+          "actions": [
+            {
+              "uid": "6aac2729-2b21-4018-ac37-600a60bb05f0",
+              "name": "Close rooms",
+              "type": "co",
+              "behaviour": "onClick"
+            },
+            {
+              "uid": "245182b4-f17c-4eaf-9e4c-73c141beaa67",
+              "name": "Open Kitchen",
+              "type": "r",
+              "behaviour": "onClick",
+              "pageFlipTarget": "pages/kitchen/kitchen.page"
+            }
+          ],
+          "background": {
+            "color": "transparent"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0
+          },
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          },
+          "text": "Kitchen",
+          "fontSize": {
+            "value": 56,
+            "unit": "px"
+          },
+          "activeModeIndex": "$avstudio_currentPage$",
+          "modes": [
+            {
+              "name": "kitchen/kitchen.page",
+              "modeProps": {
+                "iconName": "LuCheck",
+                "textColor": "#9df4ec",
+                "iconColor": "#9df4ec"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uuid": "3670910e-cd19-4300-b374-be9b7b492ecd",
+      "name": "Dismiss",
+      "cssClass": "dismiss",
+      "elements": [
+        {
+          "uuid": "f316d431-4760-4619-893e-9510a0cc1064",
+          "type": "button",
+          "name": "Dismiss",
+          "cssClass": "up",
+          "iconName": "LuChevronUp",
+          "iconPosition": "right",
+          "iconColor": "#ffffff",
+          "textColor": "#ffffff",
+          "iconSize": {
+            "value": 26,
+            "unit": "px"
+          },
+          "actions": [
+            {
+              "uid": "de480c15-dd16-4912-a2bc-17a60a6cf9a6",
+              "name": "Close rooms",
+              "type": "co",
+              "behaviour": "onClick"
+            }
+          ],
+          "background": {
+            "color": "transparent"
+          },
+          "border": {
+            "useBorder": true,
+            "borderWidth": 0
+          },
+          "paddingOptions": {
+            "padding": {
+              "value": 0,
+              "unit": "px"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

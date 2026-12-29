@@ -13,11 +13,13 @@ Explore three rooms with the Sunrise theme. Try **Evening** in Living Room, adju
 1. Install the AVstudio extension in VS Code and complete its account setup if prompted.
 2. Clone this repository, use **Use this template** on GitHub or extract a project ZIP. Open the folder containing `AVstudio UI/` in VS Code.
 3. Open `AVstudio UI/pages/living-room/living-room.page` and start **Live Preview**. No build step or controller is required for the sample controls.
-4. Switch rooms with the navigation buttons or swipe inward from an edge. On narrow screens, scroll to reach the lower cards.
+4. Tap the room name at the top or swipe down from the top edge to open Rooms. Select a room, or dismiss the menu with the close button, the bottom chevron or an upward swipe from the bottom edge. Swipe inward from either side to switch rooms directly.
 
 Paths below are relative to `AVstudio UI/`. The project uses local variables and sample readings. The optional music players require a configured Autonomic MMS server for playback.
 
 Each room folder contains its page, stylesheet and local cards. Living Room and Bedroom both use `pages/shared/shades.page`.
+
+The top slot in `global.slots` loads `pages/shared/header/header.page`. The current page drives both the header label and the check mark in the room list. Edit the list in `pages/shared/rooms/rooms.page`. Its responsive wrapper, `pages/shared/room-picker.page`, sizes the overlay to the full panel.
 
 ## Living Room
 
@@ -97,7 +99,7 @@ To enable playback, copy that file to `env/audio.env`, set `MMS_URL` to your ser
 ## Customize the interface
 
 - Edit the grid in each room’s CSS file. The layout reacts to the device frame. Check both AVS-10 orientations and a phone after moving a card.
-- The room pages use rain and coffee video backgrounds. The project also includes an optional sky video and a villa photograph. Configure backgrounds in Project Settings and on the individual pages.
+- Project Settings → Background draws one video behind the rooms and the shared header. Each room sets `roomVideo`, `roomOpacity` (0–100) and `roomGradient` in its page `onLoad` actions. Edit those actions to customize the room. Keep the page backgrounds transparent. The global defaults match Living Room.
 - Both custom elements include source and compiled bundles. Keep `src/entry.js` and `dist/component.min.js` together when distributing changes.
 - The timer ring changes to 60 equal marks while running. Elapsed marks dim as the active color shifts from blue to amber to coral.
 

@@ -16,30 +16,11 @@
   overflow: auto;
   scrollbar-width: none;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-template-rows: 72px max(170px, 29%) max(100px, 19%) max(44px, 8%) minmax(110px, 1fr);
-  grid-template-areas: "brand nav nav weather" "lights climate climate shades" "music climate climate humidity" "music scenes scenes humidity" "history history history history";
+  grid-template-rows: max(170px, 32%) max(100px, 21%) max(44px, 9%) minmax(110px, 1fr);
+  grid-template-areas: "lights climate climate shades" "music climate climate humidity" "music scenes scenes humidity" "history history history history";
+  padding-top: 16px;
   gap: 16px;
   min-height: 0;
-}
-:scope :where(.brand, .nav, .weather) {
-  display: flex;
-  position: relative;
-  align-items: center;
-  min-width: 0;
-}
-:scope .brand {
-  grid-area: brand;
-  gap: 10px;
-}
-:scope .weather {
-  grid-area: weather;
-  justify-content: end;
-}
-
-:scope .nav {
-  grid-area: nav;
-  justify-content: center;
-  gap: 7px;
 }
 :scope .scenesSlot { grid-area: scenes; }
 :scope .humiditySlot { grid-area: humidity; }
@@ -52,21 +33,17 @@
 }
 @container room (max-height: 575px) and (min-width: 1024px) {
   :scope > .page[data-av-layout="custom"] {
-    grid-template-rows: 52px 170px 100px 44px minmax(110px, 1fr);
+    grid-template-rows: 170px 100px 44px minmax(110px, 1fr);
     row-gap: 8px;
   }
 }
 @container room (max-width: 1023px) or (max-aspect-ratio: 1/1) {
   :scope > .page[data-av-layout="custom"] {
     grid-template-columns: 1fr 1fr;
-    grid-template-areas: "nav nav" "climate climate" "scenes scenes" "lights shades" "music humidity" "history history";
-    grid-template-rows: 52px minmax(231px, 1.8fr) 48px minmax(170px, 1fr) minmax(154px, 1fr) minmax(120px, 1fr);
+    grid-template-areas: "climate climate" "scenes scenes" "lights shades" "music humidity" "history history";
+    grid-template-rows: minmax(231px, 1.8fr) 48px minmax(170px, 1fr) minmax(154px, 1fr) minmax(120px, 1fr);
+    padding-top: 10px;
     gap: 10px;
-  }
-  :scope .nav { gap: 4px; }
-  :scope .brand,
-  :scope .weather {
-    display: none;
   }
   :scope .history {
     margin: 0 -2.63158%;

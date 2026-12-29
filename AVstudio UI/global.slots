@@ -1,6 +1,6 @@
 {
   "top": {
-    "pageKey": null,
+    "pageKey": "pages/shared/header/header.page",
     "visibleByDefault": true,
     "visibleOnPages": [],
     "hiddenOnPages": []

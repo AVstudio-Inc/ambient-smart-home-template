@@ -1,0 +1,60 @@
+{
+  "uuid": "39eab420-39e7-4504-a994-e1d4d2bff13e",
+  "name": "Room picker",
+  "layout": "responsive",
+  "flow": "column",
+  "enableCustomPageSize": true,
+  "width": {
+    "width": {
+      "value": 100,
+      "unit": "%"
+    }
+  },
+  "height": {
+    "height": {
+      "value": 100,
+      "unit": "%"
+    }
+  },
+  "actions": [
+    {
+      "uid": "93922da8-187b-4209-a9a6-1cf4d6cc5d0f",
+      "name": "Close rooms",
+      "type": "co",
+      "behaviour": "onSwipeUp"
+    }
+  ],
+  "containers": [
+    {
+      "uuid": "17db038b-e9bb-4799-82f7-79acfbb11df6",
+      "name": "Menu",
+      "flow": "column",
+      "height": {
+        "height": {
+          "value": 100,
+          "unit": "%"
+        }
+      },
+      "elements": [
+        {
+          "uuid": "956f472f-120c-4f74-b862-322910cb84f7",
+          "type": "subpage",
+          "name": "Rooms",
+          "subpageName": "pages/shared/rooms/rooms.page",
+          "width": {
+            "width": {
+              "value": 100,
+              "unit": "%"
+            }
+          },
+          "height": {
+            "height": {
+              "value": 100,
+              "unit": "%"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

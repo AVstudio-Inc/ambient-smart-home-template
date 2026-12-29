@@ -110,10 +110,10 @@
     "borderBottomLeftRadius": "var(--av-container-borderRadius)"
   },
   "overlay": {
-    "maskColor": "rgba(12,36,68,0.28)",
+    "maskColor": "rgba(6,12,14,0.86)",
     "maskOpacity": "1",
-    "maskBlur": "0px",
-    "backgroundColor": "#fff",
+    "maskBlur": "28px",
+    "backgroundColor": "transparent",
     "closeButtonColor": "#1d1714",
     "closeButtonSize": "2em",
     "closeButtonOffset": "0.5em"
